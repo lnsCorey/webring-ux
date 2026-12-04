@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "siteUrl": "https://lnsCorey.github.io/webring-ux",
+  "did": "did:web:lnscorey.github.io:webring-ux",
+  "updatedAt": "2026-12-04T18:04:41.667Z",
+  "items": [],
+  "proof": {
+    "type": "Ed25519Signature2020",
+    "created": "2026-12-04T18:04:41.667Z",
+    "verificationMethod": "did:web:lnscorey.github.io:webring-ux#key-1",
+    "signatureValue": "JQiwcifvgFsGu4EbZeb6zSF7WOzzJI7hOmj-7Cg6s0J6I6zJl-zuW-ZTyaKMKF63YxjUSfCrLT6nERJXjVeuAw"
+  }
+}

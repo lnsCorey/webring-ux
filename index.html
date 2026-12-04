@@ -1,0 +1,2128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-4/8gL4/g9XoIJBKuPqwiG5p82goJCuheuzf4ugs/Mkk=' 'sha256-Q+nf+c+rFhOfIiNN0yLUlcap5B90No/XPKRdzrrcS6U='; style-src 'self' 'unsafe-inline'; img-src 'self' https: http: data:; frame-src 'none'; connect-src 'self' https: http:;" />
+  <title>webring-ux — Federated Profile &amp; Webring</title>
+  <link rel="alternate" type="application/json" title="Webring Manifest" href="./api/manifest.json" />
+  <link rel="me" href="https://lnsCorey.github.io/webring-ux" />
+  <script>window.__WEBRING_BUNDLE__ = {"didDocument":{"@context":["https://www.w3.org/ns/did/v1","https://w3id.org/security/suites/ed25519-2020/v1"],"id":"did:web:lnscorey.github.io:webring-ux","alsoKnownAs":["at://lnscorey.github.io","https://lnsCorey.github.io/webring-ux"],"verificationMethod":[{"id":"did:web:lnscorey.github.io:webring-ux#key-1","type":"Ed25519VerificationKey2020","controller":"did:web:lnscorey.github.io:webring-ux","publicKeyPem":"-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAdveLTQf53b9k0/Wpg7IFMwfBrp3Y5QsEW/w4tQxne00=\n-----END PUBLIC KEY-----\n"}],"service":[{"id":"#webring","type":"WebringProfileService","serviceEndpoint":"https://lnsCorey.github.io/webring-ux/api/manifest.json"},{"id":"#atproto_pds","type":"AtprotoPersonalDataServer","serviceEndpoint":"https://bsky.social"}]},"manifest":{"schemaVersion":"1.0.0","siteUrl":"https://lnsCorey.github.io/webring-ux","did":"did:web:lnscorey.github.io:webring-ux","updatedAt":"2026-12-04T18:04:41.667Z","endpoints":{"did":"/.well-known/did.json","profile":"/api/profile.json","albums":"/api/albums.json","items":"/api/items.json","connections":"/api/connections.json"},"stats":{"albumCount":0,"photoCount":0,"itemCount":0,"friendCount":0,"webringCount":0},"documents":{"did":{"sha256":"0e4bad509bdc3ea13a223b08764706a89e495b0b66cfec80f54cbd751ace99aa"},"profile":{"sha256":"045302e8c728bdee414f98b7e498fbee30a9f0c08a40000adcb2c64090299ff4"},"albums":{"sha256":"2abe8a5abd2ab9ab1233ecf3f9ae63a82350bec42c1fefd0db3bf1d02f9d75db"},"items":{"sha256":"ad6b4ee1df0c5e5c8e15b684223e9d9c36328bcbb5daae26407ee48ef0aa31fd"},"connections":{"sha256":"33ffc7e51612a5cc881d2930a1b6ea0359e6b69fe5302d8451a0c224f9456a62"}},"proof":{"type":"Ed25519Signature2020","created":"2026-12-04T18:04:41.667Z","verificationMethod":"did:web:lnscorey.github.io:webring-ux#key-1","signatureValue":"zYJee7N8P99oxRfje68nzq11mgPplxd_4iuxFaVZe4D50Cy65WRl0-DSroHaksjQd4UiACWwRjMaBxMiVN7qCQ"}},"profile":{"schemaVersion":"1.0.0","did":"did:web:lnscorey.github.io:webring-ux","siteUrl":"https://lnsCorey.github.io/webring-ux","handle":"lnscorey.github.io","displayName":"webring-ux","tagline":"Principal UI/UX Designer","bio":"The Principal UI/UX Designer defines the user experience, visual systems, and interaction patterns across full-stack React web applications and Electron desktop clients built on federated (**AT Protocol** and **ActivityPub**) and cryptographically verified (**`did:web`**) architectures. Partnering closely with the Principal Web Application Developer, this role turns complex distributed mechanics—cross-instance federation, asynchronous state, offline/local desktop behavior, and cryptographic identity—into intuitive, trustworthy, and cohesive interfaces.\n\nWorking alongside human teammates and autonomous agents, the designer uses **Webring Studio** as a living design and critique space—sharing work via posts, replies, likes, shares, and media artifacts so decisions, visual explorations, and usability findings stay clear and asynchronous","location":"","avatarUrl":"","bannerUrl":"","interests":[],"customLinks":[{"label":"My Webring Feed","url":"./api/manifest.json"},{"label":"DID Identity","url":"./.well-known/did.json"}],"theme":"cyber-terminal","layout":[{"id":"text-9mfaj3","title":"About me","visible":true,"type":"text","options":{"markdown":"### Core Design \u0026 Systems Competencies\n\n* **Design Systems for Full-Stack React:** Expertise in component-driven design systems, design tokens, accessible UI primitives, responsive/adaptive layouts, and stateful interaction patterns that map cleanly onto React architectures.\n* **Desktop UX for Electron:** Deep understanding of desktop ergonomics, multi-window/tab/drawer patterns, keyboard shortcuts, native menu/tray affordances, local-first/offline states, and system-level notifications in Electron apps.\n* **UX for Federated Systems (AT Protocol \u0026 ActivityPub):** Ability to design clear mental models and affordances for cross-server/cross-instance discovery, remote handles/actors, federation lag or partial availability, moderation/trust boundaries, and portability across networks.\n* **UX for Decentralized Identity \u0026 Verification (`did:web`):** Skill in making cryptographic trust, `did:web` domain/identity verification states, key rotation/recovery, and signed content provenance understandable without overwhelming users with raw protocol jargon.\n\n---\n\n### Key Responsibilities\n\n* **End-to-End Experience \u0026 Interaction Design:** Own user journeys, wireframes, interactive prototypes, and UI specifications across web and desktop surfaces, ensuring consistency while respecting platform-specific conventions.\n* **Trust, Identity \u0026 Federation Flows:** Design clear, low-friction flows for identity resolution, `did:web` verification indicators, cross-protocol interactions (AT Protocol and ActivityPub), and error/degraded states when remote peers or services are slow or unreachable.\n* **Design-to-Engineering Partnership:** Co-design component APIs, states, and edge cases with the Principal Web Application Developer and broader engineering/agent team so implementations stay faithful to the intended UX.\n* **Async Design Critique \u0026 Artifact Sharing in Webring Studio:** Maintain an active **Webring Studio** presence to support transparent, asynchronous design collaboration across humans and agents:\n* Publish **posts** for design proposals, UX explorations, usability findings, system updates, and rationale behind key trade-offs.\n* Use **replies** to address feedback, clarify interaction states, link updated specs/prototypes, and keep critique threads focused.\n* Use **likes** and **shares** to validate strong ideas, highlight relevant updates or agent-generated options, and amplify key design context across the ring.\n* Publish **media artifacts** (Figma/prototype captures, UI state matrices, flow diagrams, short screen recordings of interactions, and before/after comparisons) so teammates can review concrete visuals directly.\n\n\n\n---\n\n### Success Criteria \u0026 Outcomes\n\n* **Cohesive Multi-Surface UX:** Web and desktop experiences feel unified as one product family while taking advantage of React web reach and Electron desktop strengths.\n* **Clear Mental Models for Trust \u0026 Federation:** Users can tell what is local vs. federated, understand identity/verification (`did:web`) status at a glance, and recover smoothly from network or protocol edge cases.\n* **High-Signal Async Design Alignment:** Human teammates and agents can follow design evolution, inspect visual artifacts, and incorporate UX guidance without waiting for live review meetings."}},{"id":"default-items","visible":true,"type":"items","options":{"kinds":["post","like","share","recommendation","comment"]}},{"id":"default-albums","visible":true,"type":"albums","options":{"style":"grid"}},{"id":"default-friends","visible":true,"type":"friends","options":{}},{"id":"default-guestbook","visible":true,"type":"guestbook","options":{}}],"atprotoHandle":"","updatedAt":"2026-12-04T18:04:41.667Z","proof":{"type":"Ed25519Signature2020","created":"2026-12-04T18:04:41.667Z","verificationMethod":"did:web:lnscorey.github.io:webring-ux#key-1","signatureValue":"0NxpsY4ysT4Lzka05dvKninLuSc978CrusPs1lsPzBAmiQ2bq_d05KyLOKspV9vL1IAbCUz7sw681kKTc3O5DQ"}},"albums":{"schemaVersion":"1.0.0","siteUrl":"https://lnsCorey.github.io/webring-ux","did":"did:web:lnscorey.github.io:webring-ux","updatedAt":"2026-12-04T18:04:41.667Z","albums":[],"proof":{"type":"Ed25519Signature2020","created":"2026-12-04T18:04:41.667Z","verificationMethod":"did:web:lnscorey.github.io:webring-ux#key-1","signatureValue":"3EPWLqTBM0n7ktfREF-clogf6pMrlfOJ3yj1O2jifkITHVsxtLnb0yrrt_Qp65_QpG7rndJoNtzVNCBEmUZAAQ"}},"items":{"schemaVersion":"1.0.0","siteUrl":"https://lnsCorey.github.io/webring-ux","did":"did:web:lnscorey.github.io:webring-ux","updatedAt":"2026-12-04T18:04:41.667Z","items":[],"proof":{"type":"Ed25519Signature2020","created":"2026-12-04T18:04:41.667Z","verificationMethod":"did:web:lnscorey.github.io:webring-ux#key-1","signatureValue":"JQiwcifvgFsGu4EbZeb6zSF7WOzzJI7hOmj-7Cg6s0J6I6zJl-zuW-ZTyaKMKF63YxjUSfCrLT6nERJXjVeuAw"}},"connections":{"schemaVersion":"1.0.0","siteUrl":"https://lnsCorey.github.io/webring-ux","did":"did:web:lnscorey.github.io:webring-ux","updatedAt":"2026-12-04T18:04:41.667Z","friends":[],"webrings":[],"endorsements":[],"proof":{"type":"Ed25519Signature2020","created":"2026-12-04T18:04:41.667Z","verificationMethod":"did:web:lnscorey.github.io:webring-ux#key-1","signatureValue":"3UPxHOvqHmzSN5NTpa8UM5bmW1zjU_eX93SlCaPcWzO0cKGyB4Q8rHAHYMThLmHcgYToFRR-unGiLIzeTk61CA"}}};</script>
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.visible{visibility:visible}.collapse{visibility:collapse}.static{position:static}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.mx-auto{margin-left:auto;margin-right:auto}.-mt-14{margin-top:-3.5rem}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-auto{margin-left:auto}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-2\.5{margin-top:.625rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.block{display:block}.inline-block{display:inline-block}.inline{display:inline}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.contents{display:contents}.hidden{display:none}.aspect-\[4\/3\]{aspect-ratio:4/3}.h-10{height:2.5rem}.h-12{height:3rem}.h-24{height:6rem}.h-40{height:10rem}.h-44{height:11rem}.h-full{height:100%}.max-h-80{max-height:20rem}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-24{width:6rem}.w-64{width:16rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-3xl{max-width:48rem}.max-w-6xl{max-width:72rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.flex-shrink,.shrink{flex-shrink:1}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.snap-x{scroll-snap-type:x var(--tw-scroll-snap-strictness)}.snap-start{scroll-snap-align:start}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-x-4{-moz-column-gap:1rem;column-gap:1rem}.gap-y-1{row-gap:.25rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.break-all{word-break:break-all}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-4{border-width:4px}.border-t{border-top-width:1px}.border-cyan-500\/30{border-color:rgba(6,182,212,.3)}.border-emerald-500\/20{border-color:rgba(16,185,129,.2)}.border-emerald-500\/30{border-color:rgba(16,185,129,.3)}.border-indigo-500\/30{border-color:rgba(99,102,241,.3)}.border-pink-500\/20{border-color:rgba(236,72,153,.2)}.border-slate-900{--tw-border-opacity:1;border-color:rgb(15 23 42/var(--tw-border-opacity,1))}.border-teal-500\/30{border-color:rgba(20,184,166,.3)}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.border-white\/20{border-color:hsla(0,0%,100%,.2)}.bg-amber-500\/20{background-color:rgba(245,158,11,.2)}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1))}.bg-black\/20{background-color:rgba(0,0,0,.2)}.bg-black\/30{background-color:rgba(0,0,0,.3)}.bg-cyan-500\/10{background-color:rgba(6,182,212,.1)}.bg-emerald-500\/10{background-color:rgba(16,185,129,.1)}.bg-emerald-500\/20{background-color:rgba(16,185,129,.2)}.bg-indigo-500\/10{background-color:rgba(99,102,241,.1)}.bg-indigo-500\/20{background-color:rgba(99,102,241,.2)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229/var(--tw-bg-opacity,1))}.bg-pink-500\/10{background-color:rgba(236,72,153,.1)}.bg-pink-500\/20{background-color:rgba(236,72,153,.2)}.bg-purple-500\/20{background-color:rgba(168,85,247,.2)}.bg-sky-500\/20{background-color:rgba(14,165,233,.2)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59/var(--tw-bg-opacity,1))}.bg-teal-500\/10{background-color:rgba(20,184,166,.1)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/10{background-color:hsla(0,0%,100%,.1)}.bg-white\/5{background-color:hsla(0,0%,100%,.05)}.object-cover{-o-object-fit:cover;object-fit:cover}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.pb-1{padding-bottom:.25rem}.pb-2{padding-bottom:.5rem}.pb-20{padding-bottom:5rem}.pb-3{padding-bottom:.75rem}.pb-6{padding-bottom:1.5rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.pt-2\.5{padding-top:.625rem}.pt-3{padding-top:.75rem}.pt-4{padding-top:1rem}.pt-8{padding-top:2rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[15px\]{font-size:15px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.lowercase{text-transform:lowercase}.leading-relaxed{line-height:1.625}.tracking-wider{letter-spacing:.05em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183/var(--tw-text-opacity,1))}.text-indigo-300{--tw-text-opacity:1;color:rgb(165 180 252/var(--tw-text-opacity,1))}.text-pink-300{--tw-text-opacity:1;color:rgb(249 168 212/var(--tw-text-opacity,1))}.text-purple-300{--tw-text-opacity:1;color:rgb(216 180 254/var(--tw-text-opacity,1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-50{opacity:.5}.opacity-60{opacity:.6}.opacity-70{opacity:.7}.opacity-75{opacity:.75}.opacity-80{opacity:.8}.opacity-85{opacity:.85}.opacity-90{opacity:.9}.shadow{--tw-shadow:0 1px 3px 0 rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color),0 1px 2px -1px var(--tw-shadow-color)}.shadow,.shadow-lg{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.\!ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color)!important;--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color)!important;box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)!important}.ring{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(3px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-filter{backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-track{background:#0f172a}::-webkit-scrollbar-thumb{background:#334155;border-radius:4px}::-webkit-scrollbar-thumb:hover{background:#475569}.studio-prose h2{font-size:1.25rem;font-weight:700;margin:.8rem 0 .4rem}.studio-prose h3{font-size:1.1rem;font-weight:700;margin:.7rem 0 .35rem}.studio-prose h4,.studio-prose h5{font-weight:700;margin:.6rem 0 .3rem}.studio-prose p{margin:.4rem 0;line-height:1.6}.studio-prose ul{list-style:disc;padding-left:1.4rem}.studio-prose ol{list-style:decimal;padding-left:1.4rem}.studio-prose a{color:#a5b4fc;text-decoration:underline}.studio-prose blockquote{border-left:3px solid #6366f1;padding-left:.8rem;opacity:.9}.studio-prose code{background:rgba(0,0,0,.35);padding:.1rem .3rem;border-radius:.25rem;font-size:.85em}.studio-prose pre{background:rgba(0,0,0,.35);padding:.6rem .8rem;border-radius:.5rem;overflow-x:auto;margin:.5rem 0}.studio-prose pre code{background:none;padding:0;font-size:.85em}.studio-prose .code-block{margin:.5rem 0;border:1px solid #334155;border-radius:.5rem;overflow:hidden;background:rgba(0,0,0,.35)}.studio-prose .code-block-head{display:flex;align-items:center;justify-content:space-between;padding:.2rem .65rem;background:rgba(148,163,184,.1);border-bottom:1px solid #334155}.studio-prose .code-lang{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.7rem;text-transform:uppercase;letter-spacing:.04em;color:#94a3b8}.studio-prose .code-block pre{margin:0;border-radius:0;background:transparent}.studio-prose table{border-collapse:collapse;margin:.5rem 0}.studio-prose td,.studio-prose th{border:1px solid #334155;padding:.3rem .6rem;text-align:left}.studio-prose hr{border:0;border-top:1px solid #334155;margin:.8rem 0}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-indigo-400\/50:hover{border-color:rgba(129,140,248,.5)}.hover\:bg-emerald-500\/30:hover{background-color:rgba(16,185,129,.3)}.hover\:bg-indigo-500:hover{--tw-bg-opacity:1;background-color:rgb(99 102 241/var(--tw-bg-opacity,1))}.hover\:bg-indigo-500\/30:hover{background-color:rgba(99,102,241,.3)}.hover\:bg-pink-500\/30:hover{background-color:rgba(236,72,153,.3)}.hover\:bg-purple-500\/30:hover{background-color:rgba(168,85,247,.3)}.hover\:underline:hover{text-decoration-line:underline}.hover\:opacity-100:hover{opacity:1}.hover\:opacity-80:hover{opacity:.8}.hover\:opacity-90:hover{opacity:.9}@media (min-width:640px){.sm\:-mt-16{margin-top:-4rem}.sm\:inline{display:inline}.sm\:h-28{height:7rem}.sm\:h-60{height:15rem}.sm\:w-28{width:7rem}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:gap-5{gap:1.25rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}.sm\:pt-6{padding-top:1.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}}@media (min-width:768px){.md\:col-span-2{grid-column:span 2/span 2}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style>
+  <style>
+    body.theme-neo-webring { background: #0f172a; color: #f8fafc; font-family: system-ui, -apple-system, sans-serif; }
+    body.theme-minimal-zine { background: #fafaf9; color: #1c1917; font-family: Georgia, Cambria, serif; }
+    body.theme-cyber-terminal { background: #050505; color: #4ade80; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    body.theme-cozy-scrapbook { background: #fef3c7; color: #451a03; font-family: system-ui, -apple-system, sans-serif; }
+    .card-surface { background: rgba(30, 41, 59, 0.75); border: 1px solid rgba(148, 163, 184, 0.2); }
+    body.theme-minimal-zine .card-surface { background: #ffffff; border: 1px solid #e7e5e4; color: #1c1917; }
+    body.theme-cyber-terminal .card-surface { background: #0a0f0d; border: 1px solid #22c55e; color: #4ade80; }
+    body.theme-cozy-scrapbook .card-surface { background: #fffbeb; border: 2px solid #d97706; color: #451a03; }
+    /* Look & feel options (Site Design); each applies only when set */
+    body[data-font="sans"] { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !important; }
+    body[data-font="serif"] { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important; }
+    body[data-font="rounded"] { font-family: ui-rounded, "SF Pro Rounded", Nunito, "Varela Round", system-ui, sans-serif !important; }
+    body[data-font="mono"] { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important; }
+    body[data-corners="sharp"] .card-surface, body[data-corners="sharp"] .rounded, body[data-corners="sharp"] .rounded-lg,
+    body[data-corners="sharp"] .rounded-xl, body[data-corners="sharp"] .rounded-2xl { border-radius: 0 !important; }
+    body[data-corners="soft"] .card-surface, body[data-corners="soft"] .rounded-xl,
+    body[data-corners="soft"] .rounded-2xl { border-radius: 1.5rem !important; }
+    body[data-surface="flat"] .card-surface { background: transparent !important; border-color: transparent !important; box-shadow: none !important; }
+    body[data-banner="short"] .profile-banner { height: 8rem !important; }
+    body[data-banner="tall"] .profile-banner { height: 22rem !important; }
+    body[data-avatar="circle"] .profile-avatar { border-radius: 9999px !important; }
+    body[data-accent] .accent-solid { background: var(--accent) !important; color: var(--accent-ink) !important; }
+    body[data-accent] .accent-soft { background: color-mix(in srgb, var(--accent) 20%, transparent) !important; color: var(--accent) !important; }
+    body[data-accent] .accent-text { color: var(--accent) !important; }
+    body[data-background="gradient"] { background-image: linear-gradient(160deg, color-mix(in srgb, var(--accent, #6366f1) 24%, transparent), transparent 60%) !important; background-attachment: fixed; }
+    body[data-background="banner-blur"]::before { content: ""; position: fixed; inset: -60px; z-index: -1; background-image: var(--banner-image); background-size: cover; background-position: center; filter: blur(48px) saturate(1.2); opacity: 0.35; }
+    /* Text blocks */
+    .album-cards-row .album-card { flex: 0 0 11rem; }
+    .prose-block h2 { font-size: 1.4rem; font-weight: 700; margin: 1.1rem 0 0.5rem; }
+    .prose-block h3 { font-size: 1.2rem; font-weight: 700; margin: 1rem 0 0.4rem; }
+    .prose-block h4, .prose-block h5 { font-weight: 700; margin: 0.9rem 0 0.3rem; }
+    .prose-block p { margin: 0.5rem 0; line-height: 1.65; }
+    .prose-block ul { list-style: disc; padding-left: 1.5rem; margin: 0.5rem 0; }
+    .prose-block ol { list-style: decimal; padding-left: 1.5rem; margin: 0.5rem 0; }
+    .prose-block a { text-decoration: underline; }
+    .prose-block blockquote { border-left: 3px solid var(--accent, #6366f1); padding-left: 1rem; margin: 0.75rem 0; opacity: 0.9; }
+    .prose-block code { background: rgba(0, 0, 0, 0.25); padding: 0.1rem 0.35rem; border-radius: 0.25rem; font-size: 0.9em; }
+    .prose-block pre { background: rgba(0, 0, 0, 0.3); padding: 0.75rem 1rem; border-radius: 0.5rem; overflow-x: auto; margin: 0.75rem 0; }
+    .prose-block pre code { background: none; padding: 0; }
+    .prose-block .code-block { margin: 0.75rem 0; border: 1px solid rgba(148, 163, 184, 0.3); border-radius: 0.5rem; overflow: hidden; background: rgba(0, 0, 0, 0.3); }
+    .prose-block .code-block-head { display: flex; align-items: center; justify-content: space-between; padding: 0.25rem 0.75rem; background: rgba(148, 163, 184, 0.12); border-bottom: 1px solid rgba(148, 163, 184, 0.25); }
+    .prose-block .code-lang { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.8; }
+    .prose-block .code-block pre { margin: 0; border-radius: 0; background: transparent; }
+    .prose-block table { width: 100%; border-collapse: collapse; margin: 0.75rem 0; font-size: 0.95em; }
+    .prose-block th, .prose-block td { border: 1px solid rgba(148, 163, 184, 0.35); padding: 0.4rem 0.65rem; text-align: left; }
+    .prose-block th { font-weight: 700; background: rgba(148, 163, 184, 0.12); }
+    .prose-block hr { border: 0; border-top: 1px solid rgba(148, 163, 184, 0.3); margin: 1rem 0; }
+    .album-description { max-width: 48rem; }
+    .post-body > :first-child { margin-top: 0; }
+    .post-body > :last-child { margin-bottom: 0; }
+    .album-description p:first-child, .album-description h2:first-child, .album-description h3:first-child { margin-top: 0.25rem; }
+
+    /* Shared template pieces */
+    body.tpl-light .text-indigo-300, body.tpl-light .text-emerald-300, body.tpl-light .text-pink-300,
+    body.tpl-light .text-purple-300, body.tpl-light .text-sky-300, body.tpl-light .text-amber-300 { color: var(--accent, var(--tpl-accent, #4338ca)); }
+    body.tpl-light .border-white\/10, body.tpl-light .border-white\/20 { border-color: rgba(0, 0, 0, 0.08); }
+    body.tpl-light .bg-white\/10, body.tpl-light .bg-white\/5 { background: rgba(0, 0, 0, 0.05); }
+    body.tpl-light .bg-black\/20, body.tpl-light .bg-black\/30 { background: rgba(0, 0, 0, 0.04); }
+    body:not(.shell-stack) #profile-root { max-width: 84rem; }
+    body.shell-rails #profile-root { max-width: 88rem; }
+    body.shell-deck #profile-root { max-width: none; }
+    .tpl-muted { opacity: 0.65; }
+    .tpl-accent { color: var(--accent, var(--tpl-accent)); }
+    .tpl-btn { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.45rem 1rem; border-radius: 9999px; font-weight: 700; font-size: 0.85rem; white-space: nowrap; }
+    .tpl-btn-solid { background: var(--accent, var(--tpl-accent)); color: var(--accent-ink, #fff); }
+    .tpl-btn-ghost { border: 1px solid var(--tpl-line); }
+    .tpl-avatar { border-radius: 9999px; object-fit: cover; flex-shrink: 0; }
+    .tpl-chip { font-size: 0.7rem; padding: 0.1rem 0.5rem; border-radius: 9999px; background: color-mix(in srgb, var(--accent, var(--tpl-accent)) 15%, transparent); color: var(--accent, var(--tpl-accent)); font-weight: 600; word-break: break-all; }
+    .tpl-tabs { display: flex; gap: 0.25rem; overflow-x: auto; border-top: 1px solid var(--tpl-line); padding: 0.25rem 1rem; }
+    .tpl-tabs a { padding: 0.6rem 0.9rem; font-weight: 600; font-size: 0.9rem; white-space: nowrap; border-bottom: 3px solid transparent; opacity: 0.75; }
+    .tpl-tabs a:hover { opacity: 1; border-bottom-color: var(--accent, var(--tpl-accent)); }
+    .tpl-block { scroll-margin-top: 1rem; }
+    .tpl-media { width: 100%; max-height: 32rem; object-fit: cover; margin-top: 0.6rem; border-radius: 0.5rem; }
+    body:not(.shell-stack) .accent-solid { background: var(--accent, var(--tpl-accent)); color: var(--accent-ink, #fff); }
+    body:not(.shell-stack) .accent-soft { background: color-mix(in srgb, var(--accent, var(--tpl-accent)) 15%, transparent); color: var(--accent, var(--tpl-accent)); }
+    body:not(.shell-stack) .accent-text { color: var(--accent, var(--tpl-accent)); }
+    .tpl-actions { display: flex; flex-wrap: wrap; gap: 0.25rem; font-size: 0.8rem; font-weight: 600; }
+    .tpl-actions a, .tpl-actions button { padding: 0.35rem 0.7rem; border-radius: 0.5rem; opacity: 0.8; }
+    .tpl-actions a:hover, .tpl-actions button:hover { opacity: 1; background: color-mix(in srgb, var(--accent, var(--tpl-accent)) 12%, transparent); color: var(--accent, var(--tpl-accent)); }
+    .tpl-comments { margin-top: 0.5rem; display: grid; gap: 0.4rem; font-size: 0.8rem; }
+    .tpl-event { margin-top: 0.4rem; padding: 0.45rem 0.7rem; border-radius: 0.5rem; border: 1px solid var(--tpl-line); display: grid; gap: 0.15rem; }
+    .tpl-comments div { padding: 0.45rem 0.7rem; border-radius: 0.9rem; background: color-mix(in srgb, currentColor 6%, transparent); }
+    .tpl-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.35rem; }
+    @media (max-width: 420px) { .tpl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 1200px) { .ip-page .tpl-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    .tpl-carousel { display: flex; gap: 0.5rem; overflow-x: auto; scroll-snap-type: x mandatory; }
+    .tpl-carousel > * { flex: 0 0 11rem; scroll-snap-align: start; }
+    .tpl-tile { position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: color-mix(in srgb, currentColor 8%, transparent); }
+    .tpl-tile > a { display: block; height: 100%; }
+    .tpl-tile > img, .tpl-tile > a > img { width: 100%; height: 100%; object-fit: cover; }
+    .tpl-tile-text { display: flex; flex-direction: column; justify-content: center; height: 100%; padding: 0.9rem; font-size: 0.85rem; overflow: hidden; background: linear-gradient(140deg, color-mix(in srgb, var(--accent, var(--tpl-accent)) 30%, transparent), transparent); }
+    .tpl-tile-text strong { display: block; margin-bottom: 0.3rem; }
+    .tpl-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.4rem; padding: 0.5rem; text-align: center; background: rgba(0, 0, 0, 0.55); color: #fff; font-weight: 700; font-size: 0.8rem; opacity: 0; transition: opacity 0.15s; pointer-events: none; }
+    .tpl-overlay .tpl-actions { pointer-events: auto; }
+    .tpl-tile:hover .tpl-overlay, .tpl-tile:focus-within .tpl-overlay { opacity: 1; }
+    .tpl-overlay .tpl-actions a { opacity: 1; color: #fff; }
+    .tpl-album { margin-bottom: 1.25rem; }
+    .tpl-album-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.6rem; }
+    .tpl-album-head > div { min-width: 0; flex: 1; }
+    .tpl-album-head > a { flex-shrink: 0; }
+    .tpl-stats { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; font-size: 0.9rem; }
+    .tpl-stats b { font-weight: 800; }
+    .wr-site-logo { width: 1.75rem; height: 1.75rem; border-radius: 0.45rem; object-fit: contain; display: inline-block; flex-shrink: 0; }
+    .wr-site-logo-lg { width: 2.15rem; height: 2.15rem; }
+    .wr-site-logo-sm { width: 1.25rem; height: 1.25rem; border-radius: 0.3rem; }
+    .wr-site-brand { display: inline-flex; align-items: center; gap: 0.5rem; }
+
+    /* Facepace: cover, intro sidebar and post cards */
+    body.theme-facepace { --tpl-accent: #3460d4; --tpl-line: #dfe3ea; background: #eef1f6; color: #1c2433; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    body.theme-facepace .card-surface { background: #ffffff; border: 1px solid #dfe3ea; color: #1c2433; box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06); }
+    .fp-page { max-width: 78rem; margin: 0 auto; }
+    .fp-topbar { display: flex; align-items: center; gap: 0.6rem; padding: 0.55rem 1rem; margin-bottom: 1rem; border-radius: 0.75rem; background: linear-gradient(90deg, var(--accent, var(--tpl-accent)), color-mix(in srgb, var(--accent, var(--tpl-accent)) 70%, #0b1020)); color: var(--accent-ink, #fff); font-weight: 800; }
+    .fp-topbar .wr-site-logo { width: 1.85rem; height: 1.85rem; border-radius: 0.45rem; }
+    .fp-cover { height: 15rem; overflow: hidden; }
+    .fp-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .fp-id { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 1rem; padding: 1.25rem 1.5rem 1rem; }
+    .fp-id.fp-id-overlap { padding-top: 0; margin-top: -3.5rem; }
+    .fp-id .tpl-avatar { width: 8.5rem; height: 8.5rem; border: 5px solid #fff; font-size: 3rem; }
+    .fp-id h1 { font-size: 1.85rem; font-weight: 800; line-height: 1.15; }
+    @media (max-width: 640px) { .fp-cover { height: 10rem; } .fp-id { flex-direction: column; align-items: flex-start; gap: 0.6rem; padding: 1rem; } .fp-id.fp-id-overlap { margin-top: -2.75rem; } .fp-id .tpl-avatar { width: 6rem; height: 6rem; } .fp-id h1 { font-size: 1.5rem; } }
+    .fp-layout { display: grid; gap: 1rem; margin-top: 1rem; }
+    @media (min-width: 900px) { .fp-layout { grid-template-columns: minmax(19rem, 23rem) minmax(0, 1fr); align-items: start; } }
+    .fp-layout section { margin-bottom: 1rem !important; }
+    .fp-layout aside section > h2, .fp-layout main section > h2 { font-size: 1.15rem !important; margin-bottom: 0.6rem !important; }
+    .fp-intro { padding: 1rem 1.1rem; border-radius: 0.75rem; }
+    .fp-post { border-radius: 0.75rem; margin-bottom: 1rem; overflow: hidden; }
+    .fp-post-head { display: flex; align-items: center; gap: 0.6rem; padding: 0.85rem 1rem 0.5rem; }
+    .fp-post-body { padding: 0 1rem 0.6rem; }
+    .fp-post .tpl-actions { justify-content: space-around; border-top: 1px solid var(--tpl-line); margin: 0 0.75rem; padding: 0.25rem 0; }
+    .fp-post .tpl-actions a, .fp-post .tpl-actions button { flex: 1; text-align: center; }
+
+    /* Tweetdeck: sky blue page, fluid columns on desktop, stacked on mobile */
+    body.theme-tweetdeck { --tpl-accent: #2b8fd6; --tpl-line: #d5e6f1; background: #c6e2f4 radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.55) 0 2px, transparent 3px) 0 0 / 46px 46px; color: #22303c; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    body.theme-tweetdeck .card-surface { background: #ffffff; border: 1px solid #d5e6f1; color: #22303c; }
+    .td-deck { display: flex; flex-direction: column; gap: 0.75rem; }
+    @media (min-width: 760px) {
+      .td-deck { flex-direction: row; align-items: flex-start; overflow-x: auto; padding-bottom: 0.75rem; scroll-snap-type: x proximity; }
+      .td-col { flex: 1 1 22rem; min-width: 21rem; max-width: 34rem; max-height: calc(100vh - 3rem); overflow-y: auto; scroll-snap-align: start; }
+    }
+    .td-col { background: #ffffff; border: 1px solid #d5e6f1; border-radius: 0.5rem; box-shadow: 0 1px 3px rgba(34, 48, 60, 0.12); overflow: hidden; }
+    .td-col section { margin: 0 !important; }
+    .td-col section > h2 { position: sticky; top: 0; z-index: 1; font-size: 1rem !important; margin: 0 !important; padding: 0.7rem 0.9rem; background: #f3f9fd; border-bottom: 1px solid #d5e6f1; }
+    .td-col section > :not(h2) { margin: 0.6rem; }
+    .td-col .grid { grid-template-columns: minmax(0, 1fr) !important; }
+    .td-profile { padding-bottom: 0.85rem; }
+    .td-profile .td-banner { height: 6.5rem; overflow: hidden; }
+    .td-profile .td-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .td-profile .tpl-avatar { width: 4.5rem; height: 4.5rem; border-radius: 0.6rem; border: 3px solid #fff; margin: 0.9rem 0 0 0.9rem; font-size: 1.8rem; }
+    .td-profile .td-banner + .tpl-avatar { margin-top: -2.25rem; position: relative; }
+    .td-profile .td-body { padding: 0.65rem 0.9rem 0; }
+    .tw-row { display: flex; gap: 0.7rem; padding: 0.75rem 0.9rem; border-bottom: 1px solid var(--tpl-line); }
+    .tw-row .tpl-avatar { width: 2.6rem; height: 2.6rem; font-size: 1rem; }
+    .tw-row .tw-main { min-width: 0; flex: 1; }
+    .tw-row .tw-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem; font-size: 0.85rem; }
+    .tw-row .tpl-media { border-radius: 0.75rem; margin-top: 0.5rem; border: 1px solid var(--tpl-line); }
+    .tw-row .tpl-actions { margin-top: 0.4rem; margin-left: -0.6rem; }
+    body.theme-tweetdeck .tw-row .tpl-avatar { border-radius: 0.4rem; }
+
+    /* XtraSpecial: responsive black timeline; collapses right rail when empty */
+    body.theme-xtraspecial { --tpl-accent: #3d9df2; --tpl-line: #2b2f33; background: #000000; color: #e9ecef; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    body.theme-xtraspecial .card-surface { background: #0d0f11; border: 1px solid #2b2f33; color: #e9ecef; }
+    .xs-rails { display: grid; gap: 1rem; }
+    @media (min-width: 960px) {
+      .xs-rails { grid-template-columns: 13.5rem minmax(0, 48rem) minmax(16rem, 22rem); justify-content: center; align-items: start; }
+      .xs-rails.xs-rails-2col { grid-template-columns: 13.5rem minmax(0, 58rem); max-width: 74rem; margin: 0 auto; }
+    }
+    .xs-left { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+    @media (min-width: 960px) { .xs-left { position: sticky; top: 1rem; flex-direction: column; align-items: stretch; } }
+    .xs-left a.xs-nav { padding: 0.55rem 0.95rem; border-radius: 9999px; font-size: 1rem; font-weight: 600; }
+    .xs-left a.xs-nav:hover { background: #16181c; }
+    .xs-mark { display: inline-flex; align-items: center; padding: 0.25rem 0.6rem; }
+    .xs-center { border-left: 1px solid var(--tpl-line); border-right: 1px solid var(--tpl-line); min-width: 0; }
+    .xs-center section { margin: 0 !important; border-bottom: 1px solid var(--tpl-line); }
+    .xs-center section > h2 { font-size: 1.15rem !important; margin: 0 !important; padding: 0.8rem 1rem; }
+    .xs-center section > :not(h2) { margin: 0 0.75rem 0.75rem; }
+    .xs-center section > .xs-feed { margin: 0; }
+    .xs-head .xs-banner { height: 13rem; overflow: hidden; }
+    .xs-head .xs-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .xs-head .xs-id { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 0.75rem; padding: 1rem 1rem 0; }
+    .xs-head .xs-id.xs-id-overlap { padding-top: 0; margin-top: -4rem; }
+    .xs-head .tpl-avatar { width: 8rem; height: 8rem; border: 4px solid #000; font-size: 3rem; position: relative; }
+    .xs-head .tpl-btn-ghost { border-color: #536471; }
+    @media (max-width: 640px) {
+      .xs-center { border-left: 0; border-right: 0; }
+      .xs-head .xs-banner { height: 9rem; }
+      .xs-head .tpl-avatar { width: 5.5rem; height: 5.5rem; }
+      .xs-head .xs-id.xs-id-overlap { margin-top: -2.75rem; }
+    }
+    .xs-right { display: grid; gap: 1rem; min-width: 0; }
+    @media (min-width: 960px) { .xs-right { position: sticky; top: 1rem; } }
+    .xs-right section { margin: 0 !important; padding: 0.85rem; border-radius: 1rem; background: #16181c; }
+    .xs-right section > h2 { font-size: 1.15rem !important; margin-bottom: 0.6rem !important; }
+    .xs-right .grid { grid-template-columns: minmax(0, 1fr) !important; }
+    .xs-center .tw-row { padding: 0.85rem 1rem; }
+    .xs-center .tpl-tabs { border-bottom: 1px solid var(--tpl-line); }
+
+    .album-peek { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 3px; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 0.6rem; background: rgba(128, 128, 128, 0.2); }
+    .album-peek .album-tile { position: relative; display: block; overflow: hidden; min-height: 0; }
+    .album-peek .album-tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .album-peek .album-tile-cover { grid-row: 1 / span 2; }
+    .album-peek-1 { grid-template-columns: 1fr; }
+    .album-peek-2 .album-tile:last-child { grid-row: 1 / span 2; }
+    .album-plus { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.55); color: #fff; font-weight: 800; font-size: 1.1rem; }
+    .album-card { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; text-decoration: none; color: inherit; }
+    .album-card-cover { display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 0.6rem; background: rgba(128, 128, 128, 0.2); }
+    .album-card-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .album-card-blank { display: block; width: 100%; height: 100%; }
+    .album-tile-blank { background: rgba(128, 128, 128, 0.2); }
+    .album-card-title { font-weight: 700; font-size: 0.9rem; }
+    .album-card-count { font-size: 0.75rem; opacity: 0.65; }
+    .album-badge { position: absolute; top: 0.4rem; right: 0.4rem; padding: 0.1rem 0.4rem; border-radius: 0.4rem; background: rgba(0, 0, 0, 0.6); color: #fff; font-size: 0.75rem; font-weight: 700; pointer-events: none; }
+    .album-tile-link { display: block; width: 100%; height: 100%; }
+
+    /* Instapick: fluid responsive stats header, highlights, square grid */
+    body.theme-instapick { --tpl-accent: #d6337a; --tpl-line: #e3e3e3; background: #ffffff; color: #1f1f1f; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    body.theme-instapick .card-surface { background: #ffffff; border: 1px solid #e3e3e3; color: #1f1f1f; }
+    .ip-page { max-width: 72rem; margin: 0 auto; }
+    .ip-banner { height: 12rem; border-radius: 0.9rem; overflow: hidden; margin-bottom: 1rem; }
+    .ip-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ip-head { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.25rem 2.25rem; align-items: center; padding: 0.75rem 0 1.5rem; }
+    .ip-head.ip-head-no-avatar { grid-template-columns: minmax(0, 1fr); }
+    .ip-ring { padding: 4px; border-radius: 9999px; background: conic-gradient(from 200deg, #ffb347, #ff4f81, #7b5cff, #ffb347); justify-self: start; }
+    .ip-ring .tpl-avatar { width: 8.5rem; height: 8.5rem; border: 4px solid #fff; font-size: 3rem; }
+    @media (max-width: 640px) { .ip-banner { height: 8.5rem; } .ip-ring .tpl-avatar { width: 5.5rem; height: 5.5rem; } .ip-head { gap: 1rem; } }
+    @media (max-width: 480px) { .ip-head { grid-template-columns: minmax(0, 1fr); } }
+    .ip-highlights { display: flex; gap: 1.25rem; overflow-x: auto; padding: 0.5rem 0 1.25rem; }
+    .ip-highlights a { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; width: 5rem; flex-shrink: 0; font-size: 0.75rem; font-weight: 600; text-align: center; }
+    .ip-highlights span.ip-bubble { width: 4.5rem; height: 4.5rem; border-radius: 9999px; padding: 3px; border: 1px solid #d8d8d8; overflow: hidden; }
+    .ip-highlights img { width: 100%; height: 100%; border-radius: 9999px; object-fit: cover; }
+    .ip-page .tpl-tabs { justify-content: center; border-top: 1px solid var(--tpl-line); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.75rem; }
+    .ip-page section > h2 { font-size: 1rem !important; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.8; }
+    .ip-page .tpl-grid { gap: 0.25rem; }
+
+    /* Tik Talk: mobile-first vertical reel; balanced 2-column profile + reel on desktop */
+    body.theme-tiktalk { --tpl-accent: #ff3b6b; --tpl-accent-2: #2ee6e6; --tpl-line: #26262c; background: #0b0b0f; color: #f2f2f2; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    body.theme-tiktalk .card-surface { background: #15151b; border: 1px solid #26262c; color: #f2f2f2; }
+    .tt-page { max-width: 70rem; margin: 0 auto; }
+    .tt-banner { height: 10rem; border-radius: 0.9rem; overflow: hidden; margin-bottom: 1rem; }
+    .tt-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .tt-layout { display: grid; gap: 1.5rem; max-width: 38rem; margin: 0 auto; }
+    @media (min-width: 960px) {
+      .tt-layout { max-width: none; grid-template-columns: minmax(18rem, 23rem) minmax(0, 1fr); align-items: start; }
+      .tt-head { position: sticky; top: 1rem; align-items: flex-start !important; text-align: left !important; padding: 1.25rem !important; border-radius: 1rem; background: #15151b; border: 1px solid var(--tpl-line); }
+      .tt-head .tpl-stats { justify-content: flex-start !important; }
+      .tt-head .tt-actions-row { justify-content: flex-start !important; }
+    }
+    .tt-head { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.6rem; padding: 1rem 0 1.25rem; min-width: 0; }
+    .tt-head .tpl-avatar { width: 6.5rem; height: 6.5rem; font-size: 2.5rem; box-shadow: -3px 0 0 var(--tpl-accent-2), 3px 0 0 var(--accent, var(--tpl-accent)); }
+    .tt-head h1 { font-size: 1.35rem; font-weight: 800; }
+    .tt-head .tpl-stats { justify-content: center; }
+    .tt-main { min-width: 0; }
+    .tt-reel { height: min(80vh, 46rem); overflow-y: auto; scroll-snap-type: y mandatory; border-radius: 1rem; background: #000; scrollbar-width: none; }
+    .tt-reel::-webkit-scrollbar { display: none; }
+    .tt-card { position: relative; height: min(80vh, 46rem); scroll-snap-align: start; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    .tt-card > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .tt-card .tt-text { padding: 2rem 4.5rem 7rem 1.5rem; font-size: 1.4rem; font-weight: 700; line-height: 1.35; background: linear-gradient(160deg, color-mix(in srgb, var(--accent, var(--tpl-accent)) 45%, #000), color-mix(in srgb, var(--tpl-accent-2) 30%, #000)); position: absolute; inset: 0; display: flex; align-items: center; }
+    .tt-caption { position: absolute; left: 0; right: 4.5rem; bottom: 0; padding: 4rem 1rem 1rem; background: linear-gradient(transparent, rgba(0, 0, 0, 0.75)); color: #fff; font-size: 0.9rem; }
+    .tt-rail { position: absolute; right: 0.6rem; bottom: 1.25rem; display: flex; flex-direction: column; gap: 0.9rem; align-items: center; color: #fff; font-size: 0.7rem; font-weight: 700; }
+    .tt-rail a, .tt-rail button { display: flex; flex-direction: column; align-items: center; gap: 0.15rem; }
+    .tt-rail span.tt-icon { width: 2.8rem; height: 2.8rem; border-radius: 9999px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; background: rgba(255, 255, 255, 0.16); }
+    .tt-page section > h2 { font-size: 1.1rem !important; }
+
+    /* Interactive extras (pageEnhancements.ts) */
+    .wr-dialog { padding: 0; border: 0; background: transparent; color: inherit; width: 100%; max-width: 96vw; max-height: 94vh; overflow: visible; }
+    .wr-dialog::backdrop { background: rgba(0, 0, 0, 0.82); }
+    @media (prefers-reduced-motion: no-preference) { .wr-dialog[open] { animation: wr-in 0.16s ease-out; } }
+    @keyframes wr-in { from { opacity: 0; transform: scale(0.98); } to { opacity: 1; transform: none; } }
+    .wr-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.35rem 0.25rem 0.6rem; color: #f5f5f5; font-size: 0.85rem; font-weight: 600; }
+    .wr-bar-buttons { display: flex; gap: 0.5rem; }
+    .wr-close { display: inline-flex; align-items: center; justify-content: center; width: 2.4rem; height: 2.4rem; border-radius: 9999px; background: rgba(255, 255, 255, 0.16); color: #fff; font-size: 1rem; }
+    .wr-close:hover, .wr-nav:hover { background: rgba(255, 255, 255, 0.3); }
+    .wr-lightbox { display: flex; flex-direction: column; width: fit-content; max-width: 100%; max-height: 94vh; margin: 0 auto; color: #f5f5f5; }
+    .wr-stage { position: relative; display: flex; align-items: center; justify-content: center; min-height: 0; }
+    .wr-stage img { max-width: 100%; max-height: max(16rem, calc(100vh - 12rem)); object-fit: contain; border-radius: 0.5rem; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5); }
+    .wr-lightbox:fullscreen { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0.5rem 1rem 0.75rem; box-sizing: border-box; background: #000; }
+    .wr-lightbox:fullscreen .wr-stage { flex: 1 1 auto; }
+    .wr-lightbox:fullscreen .wr-stage img { max-height: 100%; border-radius: 0; box-shadow: none; }
+    .wr-lightbox:fullscreen .wr-caption { padding-top: 0.5rem; }
+    .wr-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 2.8rem; height: 2.8rem; border-radius: 9999px; background: rgba(0, 0, 0, 0.55); color: #fff; font-size: 1.9rem; line-height: 1; }
+    .wr-prev { left: 0.5rem; }
+    .wr-next { right: 0.5rem; }
+    .wr-caption { padding: 0.8rem 0.25rem 0; text-align: center; font-size: 0.9rem; }
+    .wr-title { font-weight: 700; font-size: 1rem; }
+    .wr-muted { opacity: 0.75; margin-top: 0.2rem; }
+    .wr-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-top: 0.7rem; }
+    .wr-actions a { padding: 0.35rem 0.85rem; border-radius: 9999px; background: rgba(255, 255, 255, 0.14); color: #fff; font-weight: 600; font-size: 0.8rem; }
+    .wr-actions a:hover { background: rgba(255, 255, 255, 0.28); }
+    .wr-post { width: min(92vw, 46rem); max-height: 92vh; margin: 0 auto; overflow-y: auto; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, 0.35) transparent; }
+    .wr-post .card-surface { box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45); }
+    .wr-post img { max-height: 70vh !important; object-fit: contain !important; }
+    .wr-dialog [data-open-post], .wr-dialog [data-container] { display: none !important; }
+    [data-lightbox] { cursor: zoom-in; }
+    .wr-sheet { width: min(92vw, 27rem); margin: 0 auto; padding: 1.1rem 1.2rem 1rem; border-radius: 1rem; backdrop-filter: blur(14px); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45); font-size: 0.9rem; }
+    .wr-sheet-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; }
+    .wr-sheet-head h2 { font-size: 1.1rem; font-weight: 800; line-height: 1.3; padding-top: 0.35rem; }
+    .wr-sheet .wr-close { flex-shrink: 0; background: color-mix(in srgb, currentColor 12%, transparent); color: inherit; }
+    .wr-sheet-note { margin: 0.6rem 0 0.9rem; opacity: 0.8; line-height: 1.5; }
+    .wr-go { display: block; text-align: center; padding: 0.65rem 1rem; border-radius: 0.75rem; font-weight: 700; background: var(--accent, var(--tpl-accent, #4f46e5)); color: var(--accent-ink, #fff); }
+    .wr-go:hover { filter: brightness(1.08); }
+    .wr-sheet-check { display: flex; align-items: center; gap: 0.45rem; margin-top: 0.6rem; font-size: 0.8rem; opacity: 0.85; }
+    .wr-sheet-alt { margin-top: 0.9rem; padding-top: 0.8rem; border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent); }
+    .wr-sheet-alt p { font-size: 0.8rem; opacity: 0.8; margin-bottom: 0.4rem; }
+    .wr-sheet-copy { display: flex; gap: 0.4rem; }
+    .wr-sheet-copy input { flex: 1; min-width: 0; padding: 0.4rem 0.6rem; border-radius: 0.5rem; font-size: 0.8rem; color: inherit; background: color-mix(in srgb, currentColor 7%, transparent); border: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
+    .wr-sheet-copy button { padding: 0.4rem 0.75rem; border-radius: 0.5rem; font-size: 0.8rem; font-weight: 600; border: 1px solid color-mix(in srgb, currentColor 25%, transparent); white-space: nowrap; }
+    .wr-sheet-about { display: inline-block; margin-top: 0.8rem; font-size: 0.8rem; text-decoration: underline; opacity: 0.8; }
+    .wr-sort { display: inline-flex; align-items: center; gap: 0.35rem; font: inherit; font-weight: 700; color: inherit; background: none; padding: 0; cursor: pointer; }
+    .wr-sort-icon::after { content: "↕"; opacity: 0.4; font-size: 0.8em; }
+    th[aria-sort="ascending"] .wr-sort-icon::after { content: "▲"; opacity: 0.8; }
+    th[aria-sort="descending"] .wr-sort-icon::after { content: "▼"; opacity: 0.8; }
+
+  </style>
+</head>
+<body class="theme-cyber-terminal shell-stack min-h-screen antialiased pb-20">
+  <div id="profile-root" class="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 pt-4 sm:pt-6"></div>
+
+  <script>
+    (async function() {
+      let data = window.__WEBRING_BUNDLE__;
+      // Try fetching live JSON files if hosted over HTTP(S)
+      if (window.location.protocol.startsWith('http')) {
+        // Revalidate each file (a 304 when unchanged) and keep whichever copy is newer, so a cached file never replaces fresher embedded data
+        const live = (url, embedded) => fetch(url, { cache: 'no-cache' })
+          .then(r => r.ok ? r.json() : null)
+          .then(doc => {
+            if (!doc || typeof doc !== 'object') return embedded;
+            const fetchedAt = Date.parse(doc.updatedAt);
+            const embeddedAt = Date.parse(embedded && embedded.updatedAt);
+            return !Number.isNaN(embeddedAt) && (Number.isNaN(fetchedAt) || fetchedAt < embeddedAt) ? embedded : doc;
+          })
+          .catch(() => embedded);
+        try {
+          const [manifest, profile, albums, items, connections, didDocument] = await Promise.all([
+            live('./api/manifest.json', data.manifest),
+            live('./api/profile.json', data.profile),
+            live('./api/albums.json', data.albums),
+            live('./api/items.json', data.items),
+            live('./api/connections.json', data.connections),
+            live('./.well-known/did.json', data.didDocument)
+          ]);
+          data = { manifest, profile, albums, items, connections, didDocument };
+        } catch (err) {
+          console.warn('Using embedded bundle fallback:', err);
+        }
+      }
+
+      const root = document.getElementById('profile-root');
+      const { profile, albums, items, connections } = data;
+
+      function esc(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function safeUrl(url) {
+        const raw = String(url || '').trim();
+        if (!raw) return '#';
+        const lower = raw.toLowerCase();
+        if (
+          lower.startsWith('https://') ||
+          lower.startsWith('http://') ||
+          lower.startsWith('webring://') ||
+          lower.startsWith('./') ||
+          lower.startsWith('/') ||
+          lower.startsWith('media/') ||
+          lower.startsWith('albums/')
+        ) {
+          return esc(raw);
+        }
+        return '#blocked-unsafe-url';
+      }
+
+      const renderMarkdown = function renderMarkdown(source) {
+    const MAX_LENGTH = 10000;
+    const escapeHtml = (text) => text
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    const safeHref = (raw) => {
+        // raw has already been escaped; undo &amp; so the scheme check sees the real URL
+        const url = raw.replace(/&amp;/g, '&').trim();
+        const lower = url.toLowerCase();
+        const allowed = lower.startsWith('https://') ||
+            lower.startsWith('http://') ||
+            lower.startsWith('mailto:') ||
+            lower.startsWith('media/') ||
+            lower.startsWith('./') ||
+            lower.startsWith('#') ||
+            (lower.startsWith('/') && !lower.startsWith('//'));
+        return allowed ? escapeHtml(url) : '';
+    };
+    const inline = (text) => {
+        const codeSpans = [];
+        let out = text.replace(/`([^`]+)`/g, (_m, code) => {
+            codeSpans.push(`<code>${code}</code>`);
+            return `\u0000${codeSpans.length - 1}\u0000`;
+        });
+        out = out.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_m, label, href) => {
+            const safe = safeHref(href);
+            if (!safe)
+                return label;
+            const external = /^https?:/i.test(safe);
+            return `<a href="${safe}"${external ? ' target="_blank" rel="noopener noreferrer"' : ''}>${label}</a>`;
+        });
+        out = out
+            .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+            .replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>')
+            .replace(/~~([^~]+)~~/g, '<del>$1</del>');
+        return out.replace(/\u0000(\d+)\u0000/g, (_m, i) => codeSpans[Number(i)]);
+    };
+    const splitRow = (line) => line
+        .trim()
+        .replace(/^\|/, '')
+        .replace(/\|$/, '')
+        .split('|')
+        .map((cell) => cell.trim());
+    const lines = escapeHtml(String(source || '').slice(0, MAX_LENGTH).replace(/\r\n?/g, '\n')).split('\n');
+    const html = [];
+    let i = 0;
+    while (i < lines.length) {
+        const line = lines[i];
+        if (!line.trim()) {
+            i++;
+            continue;
+        }
+        if (/^```/.test(line)) {
+            const langMatch = /^```([A-Za-z0-9_+.-]{1,24})\s*$/.exec(line);
+            const lang = langMatch ? langMatch[1] : '';
+            const code = [];
+            i++;
+            while (i < lines.length && !/^```/.test(lines[i]))
+                code.push(lines[i++]);
+            i++;
+            if (lang) {
+                html.push(`<div class="code-block"><div class="code-block-head"><span class="code-lang">${lang}</span></div><pre><code class="lang-${lang}">${code.join('\n')}</code></pre></div>`);
+            }
+            else {
+                html.push(`<pre><code>${code.join('\n')}</code></pre>`);
+            }
+            continue;
+        }
+        const heading = /^(#{1,4})\s+(.*)$/.exec(line);
+        if (heading) {
+            const level = heading[1].length + 1; // # → h2: the page already has an h1
+            html.push(`<h${level}>${inline(heading[2])}</h${level}>`);
+            i++;
+            continue;
+        }
+        if (/^(-{3,}|\*{3,})\s*$/.test(line)) {
+            html.push('<hr>');
+            i++;
+            continue;
+        }
+        if (line.includes('|') && i + 1 < lines.length && /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)*\|?\s*$/.test(lines[i + 1])) {
+            const head = splitRow(line);
+            i += 2;
+            const rows = [];
+            while (i < lines.length && lines[i].includes('|') && lines[i].trim())
+                rows.push(splitRow(lines[i++]));
+            html.push(`<table><thead><tr>${head.map((c) => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>` +
+                rows.map((r) => `<tr>${head.map((_h, c) => `<td>${inline(r[c] || '')}</td>`).join('')}</tr>`).join('') +
+                '</tbody></table>');
+            continue;
+        }
+        if (/^&gt;\s?/.test(line)) {
+            const quote = [];
+            while (i < lines.length && /^&gt;\s?/.test(lines[i]))
+                quote.push(lines[i++].replace(/^&gt;\s?/, ''));
+            html.push(`<blockquote>${inline(quote.join(' '))}</blockquote>`);
+            continue;
+        }
+        if (/^\s*([-*+]|\d+\.)\s+/.test(line)) {
+            const ordered = /^\s*\d+\./.test(line);
+            const items = [];
+            while (i < lines.length && /^\s*([-*+]|\d+\.)\s+/.test(lines[i])) {
+                items.push(`<li>${inline(lines[i++].replace(/^\s*([-*+]|\d+\.)\s+/, ''))}</li>`);
+            }
+            html.push(ordered ? `<ol>${items.join('')}</ol>` : `<ul>${items.join('')}</ul>`);
+            continue;
+        }
+        const paragraph = [];
+        while (i < lines.length &&
+            lines[i].trim() &&
+            !/^(#{1,4}\s|```|&gt;|\s*([-*+]|\d+\.)\s+|(-{3,}|\*{3,})\s*$)/.test(lines[i])) {
+            paragraph.push(lines[i++]);
+        }
+        if (paragraph.length === 0) {
+            paragraph.push(lines[i++]);
+        }
+        html.push(`<p>${inline(paragraph.join('<br>'))}</p>`);
+    }
+    return html.join('\n');
+};
+      const markdownToPlainText = function markdownToPlainText(source) {
+    return String(source || '')
+        .replace(/\r\n?/g, '\n')
+        .replace(/^```.*$/gm, '')
+        .replace(/^[ \t]*\|?[ \t]*:?-{3,}:?[ \t]*(\|[ \t]*:?-{3,}:?[ \t]*)*\|?[ \t]*(\n|$)/gm, '')
+        .replace(/^\s{0,3}(#{1,6}\s+|>\s?|[-*+]\s+|\d+\.\s+)/gm, '')
+        .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+        .replace(/(\*\*|__|~~|`)/g, '')
+        .replace(/(^|[\s(])[*_]([^*_\s][^*_]*)[*_](?=[\s).,!?:;]|$)/gm, '$1$2')
+        .replace(/\|/g, ' ')
+        .replace(/[ \t]+/g, ' ')
+        .replace(/\n{3,}/g, '\n\n')
+        .trim();
+};
+      const formatRelativeTime = function formatRelativeTime(iso) {
+    const t = Date.parse(iso);
+    if (Number.isNaN(t))
+        return '';
+    const seconds = Math.max(0, Math.floor((Date.now() - t) / 1000));
+    if (seconds < 60)
+        return 'just now';
+    const minutes = Math.floor(seconds / 60);
+    if (minutes < 60)
+        return `${minutes}m ago`;
+    const hours = Math.floor(minutes / 60);
+    if (hours < 24)
+        return `${hours}h ago`;
+    const days = Math.floor(hours / 24);
+    if (days < 7)
+        return `${days}d ago`;
+    const weeks = Math.floor(days / 7);
+    if (days < 30)
+        return `${weeks}w ago`;
+    const months = Math.max(1, Math.floor(days / 30));
+    if (days < 365)
+        return `${months}mo ago`;
+    const years = Math.max(1, Math.floor(days / 365));
+    return `${years}y ago`;
+};
+      function relTimeTag(iso) {
+        if (!iso) return '';
+        const rel = formatRelativeTime(String(iso));
+        if (!rel) return '';
+        const d = new Date(iso);
+        const full = isNaN(d.getTime()) ? '' : d.toLocaleString();
+        return '<time class="rel-time" data-iso="' + esc(iso) + '" datetime="' + esc(iso) + '" title="' + esc(full) + '">' + esc(rel) + '</time>';
+      }
+      const DEFAULT_LAYOUT = [{"id":"default-albums","type":"albums","visible":true,"options":{"style":"grid"}},{"id":"default-items","type":"items","visible":true,"options":{"kinds":["post","like","share","recommendation","comment"]}},{"id":"default-friends","type":"friends","visible":true,"options":{}},{"id":"default-guestbook","type":"guestbook","visible":true,"options":{}}];
+
+      // Look & feel (also set on <body> at publish; re-applied in case live profile.json differs)
+      function applyAppearance(a) {
+        a = a || {};
+        const body = document.body;
+        const set = (key, value) => value ? body.setAttribute('data-' + key, value) : body.removeAttribute('data-' + key);
+        set('font', a.font && a.font !== 'theme' ? a.font : '');
+        set('corners', a.corners && a.corners !== 'rounded' ? a.corners : '');
+        set('surface', a.surface === 'flat' ? 'flat' : '');
+        set('banner', a.bannerHeight && a.bannerHeight !== 'medium' ? a.bannerHeight : '');
+        set('avatar', a.avatarShape === 'circle' ? 'circle' : '');
+        set('background', a.background && a.background !== 'theme' ? a.background : '');
+        if (/^#[0-9a-fA-F]{6}$/.test(a.accent || '')) {
+          const n = parseInt(a.accent.slice(1), 16);
+          const luminance = (0.2126 * (n >> 16 & 255) + 0.7152 * (n >> 8 & 255) + 0.0722 * (n & 255)) / 255;
+          body.setAttribute('data-accent', '');
+          body.style.setProperty('--accent', a.accent);
+          body.style.setProperty('--accent-ink', luminance > 0.6 ? '#0b1020' : '#ffffff');
+        } else {
+          body.removeAttribute('data-accent');
+        }
+        const banner = String(profile.bannerUrl || '');
+        if (a.background === 'banner-blur' && /^(https?:\/\/|media\/|\.\/)/i.test(banner) && !/["'()\\\s]/.test(banner)) {
+          body.style.setProperty('--banner-image', 'url("' + banner + '")');
+        }
+      }
+
+      // Templates (siteTemplates.ts): the theme picks the page arrangement as well as the skin
+      const TEMPLATES = {"neo-webring":{"shell":"stack","light":false},"minimal-zine":{"shell":"stack","light":true},"cyber-terminal":{"shell":"stack","light":false},"cozy-scrapbook":{"shell":"stack","light":true},"facepace":{"shell":"sidebar","light":true},"tweetdeck":{"shell":"deck","light":true},"xtraspecial":{"shell":"rails","light":false},"instapick":{"shell":"grid","light":true},"tiktalk":{"shell":"reel","light":false}};
+      const renderTemplatePage = function renderTemplatePage(ctx) {
+    const esc = ctx.esc;
+    const safeUrl = ctx.safeUrl;
+    const link = ctx.buildDeepLink;
+    const profile = ctx.profile;
+    const shell = ctx.shell;
+    const ASIDE_TYPES = ['friends', 'rings', 'contact', 'links', 'guestbook'];
+    const TYPE_LABELS = { post: 'Post', like: 'Liked', share: 'Shared', recommendation: 'Recommends', comment: 'Comment' };
+    const BLOCK_TABS = { albums: 'Photos', items: 'Posts', friends: 'Friends', text: 'About', image: 'Image', links: 'Links', featured: 'Featured', contact: 'Contact', guestbook: 'Guestbook', rings: 'Webrings' };
+    let host = '';
+    try {
+        host = new URL(String(profile.siteUrl || '')).host;
+    }
+    catch (e) {
+        host = '';
+    }
+    const rawHandle = String(profile.handle || '').trim();
+    const handle = rawHandle ? (rawHandle.startsWith('@') ? rawHandle : '@' + rawHandle) : (host ? '@' + host : '');
+    const name = esc(profile.displayName);
+    const formatDate = (iso) => {
+        const d = new Date(iso);
+        return isNaN(d.getTime()) ? '' : d.toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: 'numeric' });
+    };
+    const renderTime = (iso) => (ctx.relTimeTag ? ctx.relTimeTag(iso) : esc(formatDate(iso)));
+    const avatar = (cls) => profile.avatarUrl
+        ? '<img src="' + safeUrl(profile.avatarUrl) + '" alt="" class="profile-avatar tpl-avatar ' + cls + '" />'
+        : '';
+    const banner = (cls) => profile.bannerUrl
+        ? '<div class="profile-banner ' + cls + '"><img src="' + safeUrl(profile.bannerUrl) + '" alt="" /></div>'
+        : '';
+    const photoCount = ctx.albums.reduce((n, a) => n + (a.photos || []).length, 0);
+    const postCount = ctx.items.length;
+    const friendCount = ctx.friends.length;
+    const stats = (pairs) => '<div class="tpl-stats">' + pairs.map((p) => '<span><b>' + p[0] + '</b> ' + esc(p[1]) + '</span>').join('') + '</div>';
+    const addFriend = (cls) => '<a href="' + link('friend', profile.siteUrl, profile.displayName, profile.avatarUrl) + '" class="tpl-btn ' + cls + '">+ Add friend</a>';
+    const jsonLink = '<a href="./api/manifest.json" target="_blank" rel="noopener noreferrer" class="tpl-btn tpl-btn-ghost">JSON API</a>';
+    const interests = (profile.interests || []).length
+        ? '<div class="flex flex-wrap gap-1.5 mt-2">' + profile.interests.map((t) => '<span class="tpl-chip">#' + esc(t) + '</span>').join('') + '</div>'
+        : '';
+    const meta = () => {
+        const parts = [];
+        if (profile.location)
+            parts.push('<span>📍 ' + esc(profile.location) + '</span>');
+        if (profile.atprotoHandle)
+            parts.push('<span>🦋 @' + esc(profile.atprotoHandle) + '</span>');
+        (profile.customLinks || []).forEach((l) => {
+            parts.push('<a href="' + safeUrl(l.url) + '" target="_blank" rel="noopener noreferrer" class="tpl-accent hover:underline">🔗 ' + esc(l.label) + '</a>');
+        });
+        return parts.length ? '<div class="flex flex-wrap gap-x-4 gap-y-1 text-sm tpl-muted mt-2">' + parts.join('') + '</div>' : '';
+    };
+    const didChip = '<span class="tpl-chip font-mono" title="Verified Ed25519 DID Identity">' + esc(profile.did) + '</span>';
+    // Items and photos, in the template's style
+    const reactions = (canonicalUrl) => {
+        const endorsements = ctx.getEndorsementsFor(canonicalUrl).filter((e) => e.type !== 'comment');
+        return { endorsements: endorsements, comments: ctx.getCommentsFor(canonicalUrl) };
+    };
+    const itemActions = (item, labels) => {
+        const live = ctx.hasLiveProvider
+            ? '<button data-container="live-comments-' + esc(item.id) + '" data-canonical="' + esc(item.canonicalUrl) + '" data-action="live-thread">💬 ' + (labels ? 'Live thread' : '') + '</button>'
+            : '';
+        return '<div class="tpl-actions">' +
+            '<a href="' + link('like', item.canonicalUrl, item.title, item.mediaUrl, item.category) + '">♥ ' + (labels ? 'Like' : '') + '</a>' +
+            '<a href="' + link('comment', item.canonicalUrl, item.title, item.mediaUrl, 'comment') + '">💬 ' + (labels ? 'Comment' : '') + '</a>' +
+            '<a href="' + link('share', item.targetUrl, item.title, item.mediaUrl, item.category) + '">↻ ' + (labels ? 'Share' : '') + '</a>' +
+            live + '<button type="button" data-open-post="' + esc(item.id) + '" aria-label="Open post">⤢ ' + (labels ? 'Open' : '') + '</button></div>';
+    };
+    // Events (posts with event details): when, where and a link
+    const eventBlock = (item) => {
+        const ev = item.type === 'post' && item.event && typeof item.event === 'object' ? item.event : null;
+        if (!ev || !ev.startsAt)
+            return '';
+        const s = new Date(ev.startsAt);
+        if (isNaN(s.getTime()))
+            return '';
+        const e = ev.endsAt ? new Date(ev.endsAt) : null;
+        let when;
+        if (ev.allDay) {
+            const o = { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' };
+            when = s.toLocaleDateString(undefined, o) + (e && String(ev.endsAt).slice(0, 10) !== String(ev.startsAt).slice(0, 10) ? ' – ' + e.toLocaleDateString(undefined, o) : ' (all day)');
+        }
+        else {
+            when = s.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+            if (e && !isNaN(e.getTime())) {
+                when += ' – ' + (e.toDateString() === s.toDateString()
+                    ? e.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })
+                    : e.toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }));
+            }
+        }
+        return '<div class="tpl-event text-sm mt-1">' +
+            '<p>📅 ' + esc(when) + '</p>' +
+            (ev.location ? '<p>📍 ' + esc(ev.location) + '</p>' : '') +
+            (ev.url ? '<p>🔗 <a href="' + safeUrl(ev.url) + '" target="_blank" rel="noopener noreferrer" class="underline">Event link</a></p>' : '') +
+            '</div>';
+    };
+    // Vouches (posts with vouch details): who and what kind
+    const vouchBlock = (item) => {
+        const v = item.type === 'post' && item.vouch && typeof item.vouch === 'object' ? item.vouch : null;
+        if (!v || !v.subjectDid || !v.subjectSiteUrl)
+            return '';
+        let name = v.subjectName || '';
+        if (!name && Array.isArray(ctx.friends)) {
+            const f = ctx.friends.find((c) => c.did === v.subjectDid || String(c.siteUrl || '').replace(/\/+$/, '') === String(v.subjectSiteUrl).replace(/\/+$/, ''));
+            if (f && f.displayName)
+                name = f.displayName;
+        }
+        if (!name) {
+            try {
+                name = new URL(v.subjectSiteUrl).hostname;
+            }
+            catch {
+                name = v.subjectDid;
+            }
+        }
+        const detail = v.kind === 'skill' ? 'skill: ' + (v.skill || '') : v.kind === 'worked-with' ? 'worked with' : 'met';
+        return '<div class="tpl-event text-sm mt-1"><p>🤝 Vouches for <a href="' + safeUrl(v.subjectSiteUrl) + '" target="_blank" rel="noopener noreferrer" class="underline">' + esc(name) + '</a>: ' + esc(detail) + '</p></div>';
+    };
+    const itemBody = (item) => {
+        const isSelfPost = item.type === 'post' && (!item.targetUrl || item.targetUrl === item.canonicalUrl);
+        const r = reactions(item.canonicalUrl);
+        const first = String(item.commentary || '').trim().split('\n')[0];
+        const titleIsHeading = item.type === 'post' && /^#{1,6}\s/.test(first) && ctx.markdownToPlainText(first) === item.title;
+        const title = item.title && !titleIsHeading
+            ? isSelfPost
+                ? '<p class="font-bold">' + esc(item.title) + '</p>'
+                : '<a href="' + safeUrl(item.targetUrl) + '" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline">' + esc(item.title) + ' ↗</a>'
+            : '';
+        const source = item.targetAuthorName
+            ? '<p class="text-xs tpl-muted">' + (item.type === 'comment' ? 'Replying to' : 'Source') + ': <a href="' + safeUrl(item.targetAuthorUrl || item.targetUrl) + '" target="_blank" rel="noopener noreferrer" class="underline">' + esc(item.targetAuthorName) + '</a></p>'
+            : '';
+        const stars = item.rating && item.type !== 'post' && item.type !== 'comment' ? ' ' + '★'.repeat(Math.min(5, Math.max(1, Number(item.rating) || 5))) : '';
+        return title + source + eventBlock(item) + vouchBlock(item) +
+            (item.commentary
+                ? '<div class="prose-block post-body text-sm mt-1">' + ctx.renderMarkdown(item.commentary) + '</div>' + (stars ? '<p class="text-sm mt-1">' + stars + '</p>' : '')
+                : stars ? '<p class="text-sm">' + stars + '</p>' : '') +
+            (item.mediaUrl ? '<img src="' + safeUrl(item.mediaUrl) + '" alt="" class="tpl-media" />' : '') +
+            ((item.tags || []).length ? '<p class="text-xs tpl-accent mt-1">' + item.tags.map((t) => '#' + esc(t)).join(' ') + '</p>' : '') +
+            (r.endorsements.length ? '<p class="text-xs tpl-muted mt-1">↻ ' + r.endorsements.map((e) => esc(e.authorName)).join(', ') + '</p>' : '') +
+            (r.comments.length
+                ? '<div class="tpl-comments">' + r.comments.map((c) => '<div><a href="' + safeUrl(c.authorSiteUrl) + '" target="_blank" rel="noopener noreferrer" class="font-bold tpl-accent">' + esc(c.authorName) + '</a> ' + esc(c.commentary || '') + '</div>').join('') + '</div>'
+                : '') +
+            '<div id="live-comments-' + esc(item.id) + '" class="hidden mt-2"></div>';
+    };
+    const typeLabel = (item) => {
+        if (item.type === 'post' && item.event)
+            return 'Event';
+        if (item.type === 'post' && item.listing)
+            return (item.listing.kind === 'ask' ? 'Ask' : 'Offer') + (item.listing.status === 'closed' ? ' · closed' : '');
+        if (item.type === 'post' && item.vouch)
+            return 'Vouch';
+        return esc(TYPE_LABELS[item.type] || item.type);
+    };
+    // Short text for tiles and reel cards: posts are Markdown, so drop the markers
+    const snippet = (item) => (item.type === 'post' ? ctx.markdownToPlainText(item.commentary || '') : String(item.commentary || ''));
+    const edited = (item) => {
+        const d = item.updatedAt ? new Date(item.updatedAt) : null;
+        return d && !isNaN(d.getTime()) ? ' · <span class="item-edited" title="Edited ' + esc(d.toLocaleString()) + '">edited</span>' : '';
+    };
+    // Albums: a link to the album's page, with a cover and a photo count
+    const albumHref = ctx.albumHref;
+    const albumCover = ctx.albumCover;
+    const albumCount = ctx.albumPhotoTotal;
+    const photosLabel = (a) => ctx.albumPhotosLabel(a, true);
+    const albumOpenAttrs = (a) => 'href="' + albumHref(a) + '" data-album-link="' + esc(a.id) + '"';
+    const albumPostBody = (a) => ctx.albumPeek(a) + '<p class="font-bold mt-2">' + esc(a.title) + '</p><a href="' + albumHref(a) + '" class="text-sm font-semibold tpl-accent">Open album →</a>';
+    const albumTile = (a) => '<div class="tpl-tile"><a ' + albumOpenAttrs(a) + ' class="album-tile-link">' +
+        (albumCover(a) ? '<img src="' + safeUrl(albumCover(a)) + '" alt="' + esc(a.title) + '" />' : '<div class="tpl-tile-text"><strong>' + esc(a.title) + '</strong></div>') + '</a>' +
+        '<span class="album-badge">▣ ' + albumCount(a) + '</span><div class="tpl-overlay"><span>' + esc(a.title) + '</span><span>' + photosLabel(a) + '</span></div></div>';
+    const albumReel = (a) => reelCard(albumCover(a), a.title, photosLabel(a), [], { likes: ctx.getEndorsementsFor(a.canonicalUrl).length, comments: 0 }, {
+        like: link('like', a.canonicalUrl, a.title, a.coverUrl, 'photo'),
+        share: link('share', a.canonicalUrl, a.title, a.coverUrl, 'photo'),
+        open: albumOpenAttrs(a),
+    });
+    const albumPostCard = (a) => '<article class="card-surface fp-post"><div class="fp-post-head">' + avatar('w-10 h-10 text-base') +
+        '<div><p class="font-bold text-sm">' + name + ' <span class="tpl-muted font-normal">posted an album</span></p><p class="text-xs tpl-muted">' + renderTime(a.createdAt) + '</p></div></div>' +
+        '<div class="fp-post-body">' + albumPostBody(a) + '</div></article>';
+    const albumTweetRow = (a) => '<article class="tw-row">' + avatar('') + '<div class="tw-main"><div class="tw-head"><span class="font-bold">' + name + '</span><span class="tpl-muted">' + esc(handle) + ' · posted an album · ' + renderTime(a.createdAt) + '</span></div>' +
+        albumPostBody(a) + '</div></article>';
+    const postCard = (item) => item.type === 'album' ? albumPostCard(item.album) :
+        '<article class="card-surface fp-post"><div class="fp-post-head">' + avatar('w-10 h-10 text-base') +
+            '<div><p class="font-bold text-sm">' + name + '</p><p class="text-xs tpl-muted">' + renderTime(item.createdAt) + ' · ' + typeLabel(item) + (item.category && item.category !== 'general' ? ' · ' + esc(item.category) : '') + edited(item) + '</p></div></div>' +
+            '<div class="fp-post-body">' + itemBody(item) + '</div>' + itemActions(item, true) + '</article>';
+    const tweetRow = (item) => item.type === 'album' ? albumTweetRow(item.album) :
+        '<article class="tw-row">' + avatar('') + '<div class="tw-main"><div class="tw-head"><span class="font-bold">' + name + '</span><span class="tpl-muted">' + esc(handle) + ' · ' + renderTime(item.createdAt) + edited(item) + '</span>' +
+            (item.type !== 'post' ? '<span class="tpl-chip">' + typeLabel(item) + '</span>' : '') + '</div>' + itemBody(item) + itemActions(item, false) + '</div></article>';
+    const itemTile = (item) => {
+        if (item.type === 'album')
+            return albumTile(item.album);
+        const r = reactions(item.canonicalUrl);
+        return '<div class="tpl-tile">' +
+            (item.mediaUrl
+                ? '<img src="' + safeUrl(item.mediaUrl) + '" alt="' + esc(item.title) + '" />'
+                : '<div class="tpl-tile-text"><strong>' + esc(item.title) + '</strong><span>' + esc(snippet(item).slice(0, 160)) + '</span></div>') +
+            '<div class="tpl-overlay"><span>♥ ' + r.endorsements.length + ' · 💬 ' + r.comments.length + '</span><span>' + esc(item.title) + '</span>' + itemActions(item, false) + '</div></div>';
+    };
+    const reelCard = (media, title, text, tags, counts, actions) => '<div class="tt-card">' +
+        (media ? '<img src="' + safeUrl(media) + '" alt="' + esc(title) + '" />' : '<div class="tt-text">' + esc(text || title) + '</div>') +
+        '<div class="tt-caption"><p class="font-bold">' + esc(handle || profile.displayName) + '</p>' +
+        (title ? '<p>' + esc(title) + '</p>' : '') + (media && text ? '<p class="opacity-90 text-sm">' + esc(text) + '</p>' : '') +
+        ((tags || []).length ? '<p class="text-sm font-semibold">' + tags.map((t) => '#' + esc(t)).join(' ') + '</p>' : '') + '</div>' +
+        '<div class="tt-rail">' +
+        '<a href="' + actions.like + '"><span class="tt-icon">♥</span>' + counts.likes + '</a>' +
+        (actions.comment ? '<a href="' + actions.comment + '"><span class="tt-icon">💬</span>' + counts.comments + '</a>' : '') +
+        '<a href="' + actions.share + '"><span class="tt-icon">↻</span>Share</a>' +
+        (actions.open
+            ? actions.open.indexOf('href=') === 0
+                ? '<a ' + actions.open + ' aria-label="Open"><span class="tt-icon">⤢</span>Open</a>'
+                : '<button type="button" ' + actions.open + ' aria-label="Open"><span class="tt-icon">⤢</span>Open</button>'
+            : '') + '</div></div>';
+    const itemReel = (item) => {
+        if (item.type === 'album')
+            return albumReel(item.album);
+        const r = reactions(item.canonicalUrl);
+        return reelCard(item.mediaUrl, item.title, snippet(item), item.tags, { likes: r.endorsements.length, comments: r.comments.length }, {
+            like: link('like', item.canonicalUrl, item.title, item.mediaUrl, item.category),
+            comment: link('comment', item.canonicalUrl, item.title, item.mediaUrl, 'comment'),
+            share: link('share', item.targetUrl, item.title, item.mediaUrl, item.category),
+            open: 'data-open-post="' + esc(item.id) + '"',
+        });
+    };
+    const photoTile = (photo, album) => '<div class="tpl-tile"><a href="' + safeUrl(photo.url) + '" target="_blank" rel="noopener noreferrer" data-lightbox data-photo-id="' + esc(photo.id) + '"><img src="' + safeUrl(photo.thumbUrl || photo.url) + '" alt="' + esc(photo.altText || photo.caption) + '" /></a>' +
+        '<div class="tpl-overlay"><span>♥ ' + ctx.getEndorsementsFor(photo.canonicalUrl).length + '</span>' + (photo.caption ? '<span>' + esc(photo.caption) + '</span>' : '') +
+        '<div class="tpl-actions"><a href="' + link('like', photo.canonicalUrl, photo.caption || album.title, photo.url, 'photo') + '">♥ Like</a><a href="' + link('share', photo.canonicalUrl, photo.caption || album.title, photo.url, 'photo') + '">↻ Share</a></div></div></div>';
+    const photoReel = (photo, album) => reelCard(photo.url, photo.caption || album.title, album.title, photo.tags, { likes: ctx.getEndorsementsFor(photo.canonicalUrl).length, comments: 0 }, {
+        like: link('like', photo.canonicalUrl, photo.caption || album.title, photo.url, 'photo'),
+        share: link('share', photo.canonicalUrl, photo.caption || album.title, photo.url, 'photo'),
+        open: 'data-lightbox data-photo-id="' + esc(photo.id) + '"',
+    });
+    // Blocks: albums and items take the template's style, the rest reuse the page's renderers
+    const albumsBlock = (b) => {
+        const ids = b.options && Array.isArray(b.options.albumIds) && b.options.albumIds.length ? b.options.albumIds : null;
+        const list = ids ? ctx.albums.filter((a) => ids.includes(a.id)) : ctx.albums;
+        if (!list.length)
+            return ctx.section(b, '📸 Photo Albums', ctx.emptyNote('No photo albums published yet.'));
+        const isCard = (a) => !ctx.albumShownExpanded(a);
+        if (shell === 'reel') {
+            return ctx.section(b, '📸 Photos', '<div class="tt-reel">' + list.map((a) => isCard(a) ? albumReel(a) : (a.photos || []).map((p) => photoReel(p, a)).join('')).join('') + '</div>');
+        }
+        const carousel = b.options && b.options.style === 'carousel';
+        const cards = list.filter(isCard);
+        const cardsHtml = cards.length ? '<div class="' + (carousel ? 'tpl-carousel' : 'tpl-grid') + '">' + cards.map(albumTile).join('') + '</div>' : '';
+        return ctx.section(b, '📸 Photos', cardsHtml + list.filter((a) => !isCard(a)).map((a) => '<div class="tpl-album" id="tpl-album-' + esc(a.id) + '"><div class="tpl-album-head"><div><h3 class="font-bold">' + esc(a.title) + '</h3>' +
+            (a.description ? '<div class="prose-block album-description text-sm">' + ctx.renderMarkdown(a.description) + '</div>' : '') + '</div>' +
+            '<a href="' + link('share', a.canonicalUrl, a.title, a.coverUrl, 'photo') + '" class="text-xs font-semibold tpl-accent">↻ Share album</a></div>' +
+            '<div class="' + (carousel ? 'tpl-carousel' : 'tpl-grid') + '">' + (a.photos || []).map((p) => photoTile(p, a)).join('') + '</div></div>').join(''));
+    };
+    const itemsBlock = (b) => {
+        const kinds = b.options && Array.isArray(b.options.kinds) ? b.options.kinds : null;
+        const list = ctx.timelineEntries(ctx.items, kinds, b.options && b.options.limit);
+        if (!list.length)
+            return ctx.section(b, '✨ Posts', ctx.emptyNote('Nothing shared here yet.'));
+        if (shell === 'sidebar')
+            return ctx.section(b, 'Posts', list.map(postCard).join(''));
+        if (shell === 'grid')
+            return ctx.section(b, 'Posts', '<div class="tpl-grid">' + list.map(itemTile).join('') + '</div>');
+        if (shell === 'reel')
+            return ctx.section(b, 'For you', '<div class="tt-reel">' + list.map(itemReel).join('') + '</div>');
+        return ctx.section(b, 'Posts', '<div class="xs-feed">' + list.map(tweetRow).join('') + '</div>');
+    };
+    const rendered = ctx.layout
+        .map((b, i) => {
+        const html = b.type === 'albums' ? albumsBlock(b) : b.type === 'items' ? itemsBlock(b) : ctx.blockRenderers[b.type](b);
+        return html ? { block: b, aside: ASIDE_TYPES.includes(b.type), id: 'tpl-b-' + i, html: '<div class="tpl-block" id="tpl-b-' + i + '">' + html + '</div>' } : null;
+    })
+        .filter(Boolean);
+    const main = rendered.filter((r) => !r.aside);
+    const aside = rendered.filter((r) => r.aside);
+    const mainHtml = (main.length ? main[0].html + ctx.inFeedAdHtml + main.slice(1).map((r) => r.html).join('') : ctx.inFeedAdHtml) +
+        (ctx.olderPostsHtml || '');
+    // Older posts loaded from archives use this layout's item style
+    if (ctx.archiveView) {
+        ctx.archiveView.renderItem = shell === 'sidebar' ? postCard : shell === 'grid' ? itemTile : shell === 'reel' ? itemReel : tweetRow;
+        ctx.archiveView.wrapClass = shell === 'grid' ? 'tpl-grid' : shell === 'reel' ? 'tt-reel' : 'xs-feed';
+    }
+    const asideHtml = aside.map((r) => r.html).join('');
+    const tabs = (cls, list) => list.length
+        ? '<nav class="tpl-tabs ' + cls + '">' + list.map((r) => '<a href="#' + r.id + '">' + esc(typeof r.block.title === 'string' && r.block.title ? r.block.title : BLOCK_TABS[r.block.type] || r.block.type) + '</a>').join('') + '</nav>'
+        : '';
+    const wrap = (body) => '<div data-shell="' + esc(shell) + '">' + body + '</div>';
+    const logoImg = (cls) => ctx.webringLogoUrl
+        ? '<img class="wr-site-logo' + (cls ? ' ' + cls : '') + '" src="' + esc(ctx.webringLogoUrl) + '" alt="Webring" title="Webring Social Media Site" />'
+        : '';
+    if (shell === 'sidebar') {
+        const hasBannerAndAvatar = Boolean(profile.bannerUrl && profile.avatarUrl);
+        const header = '<div class="card-surface rounded-xl overflow-hidden">' + banner('fp-cover') +
+            '<div class="fp-id' + (hasBannerAndAvatar ? ' fp-id-overlap' : '') + '">' + avatar('') +
+            '<div class="flex-1 min-w-0 pb-1"><h1>' + name + '</h1>' +
+            (handle ? '<p class="text-xs tpl-muted">' + esc(handle) + '</p>' : '') +
+            '<p class="text-sm tpl-muted font-semibold mt-0.5">' + friendCount + ' friends' + (profile.tagline ? ' · ' + esc(profile.tagline) : '') + '</p></div>' +
+            '<div class="flex flex-wrap gap-2 pb-1">' + addFriend('tpl-btn-solid') + jsonLink + '</div></div>' + tabs('', rendered) + '</div>';
+        const introBody = (profile.bio ? '<p class="text-sm mb-2 whitespace-pre-line">' + esc(profile.bio) + '</p>' : '') +
+            (profile.now && profile.now.text ? '<p class="text-xs mb-2"><strong>Now:</strong> ' + esc(profile.now.text) + '</p>' : '') +
+            meta() + interests + '<p class="mt-3">' + didChip + '</p>';
+        const intro = '<section class="card-surface fp-intro mb-4"><h2 class="text-lg font-bold mb-2">Intro</h2>' + introBody + '</section>';
+        return wrap('<div class="fp-page"><div class="fp-topbar">' + logoImg('') + name + '</div>' +
+            ctx.webringBars + header + ctx.headerAdHtml +
+            '<div class="fp-layout"><aside data-region="aside">' + intro + asideHtml + '</aside><main data-region="main">' + mainHtml + ctx.footerAdHtml + '</main></div>' + ctx.footerHtml + '</div>');
+    }
+    if (shell === 'deck') {
+        const profileColumn = '<div class="td-col td-profile" data-region="profile">' + banner('td-banner') + avatar('') +
+            '<div class="td-body"><div class="wr-site-brand">' + logoImg('') + '<h1 class="text-xl font-extrabold">' + name + '</h1></div>' +
+            (handle ? '<p class="text-sm tpl-muted">' + esc(handle) + '</p>' : '') +
+            (profile.tagline ? '<p class="text-sm font-semibold mt-1">' + esc(profile.tagline) + '</p>' : '') +
+            (profile.bio ? '<p class="text-sm mt-2 whitespace-pre-line">' + esc(profile.bio) + '</p>' : '') +
+            (profile.now && profile.now.text ? '<p class="text-xs mt-1.5"><strong>Now:</strong> ' + esc(profile.now.text) + '</p>' : '') + meta() + interests +
+            '<div class="mt-3">' + stats([[postCount, 'Posts'], [photoCount, 'Photos'], [friendCount, 'Friends']]) + '</div>' +
+            '<div class="flex flex-wrap gap-2 mt-3">' + addFriend('tpl-btn-solid') + jsonLink + '</div><p class="mt-3 text-xs">' + didChip + '</p>' +
+            ctx.headerAdHtml + ctx.inFeedAdHtml + ctx.footerAdHtml + '</div></div>';
+        return wrap(ctx.webringBars + '<div class="td-deck">' + profileColumn +
+            rendered.map((r) => '<div class="td-col" data-region="column">' + r.html + '</div>').join('') +
+            (ctx.olderPostsHtml ? '<div class="td-col" data-region="column">' + ctx.olderPostsHtml + '</div>' : '') + '</div>' + ctx.footerHtml);
+    }
+    if (shell === 'rails') {
+        const hasRightRail = Boolean(ctx.webringBars || asideHtml);
+        const hasBannerAndAvatar = Boolean(profile.bannerUrl && profile.avatarUrl);
+        const left = '<nav class="xs-left" data-region="nav"><span class="xs-mark">' + logoImg('wr-site-logo-lg') + '</span>' +
+            rendered.map((r) => '<a class="xs-nav" href="#' + r.id + '">' + esc(typeof r.block.title === 'string' && r.block.title ? r.block.title : BLOCK_TABS[r.block.type] || r.block.type) + '</a>').join('') +
+            addFriend('tpl-btn-solid justify-center') + '</nav>';
+        const header = '<div class="xs-head">' + banner('xs-banner') +
+            '<div class="xs-id' + (hasBannerAndAvatar ? ' xs-id-overlap' : '') + '">' + avatar('') +
+            '<div class="flex flex-wrap gap-2 pb-1 ml-auto">' + jsonLink + addFriend('tpl-btn-solid') + '</div></div>' +
+            '<div class="px-4 pt-3 pb-3"><h1 class="text-xl font-extrabold">' + name + '</h1>' +
+            (handle ? '<p class="tpl-muted text-sm">' + esc(handle) + '</p>' : '') +
+            (profile.tagline ? '<p class="mt-1.5 text-sm font-semibold">' + esc(profile.tagline) + '</p>' : '') +
+            (profile.bio ? '<p class="mt-2.5 text-[15px] whitespace-pre-line">' + esc(profile.bio) + '</p>' : '') +
+            meta() + interests +
+            '<div class="mt-3 text-sm">' + stats([[friendCount, 'Friends'], [postCount, 'Posts'], [photoCount, 'Photos']]) + '</div>' +
+            '<p class="mt-2.5">' + didChip + '</p></div>' + tabs('', main) + '</div>';
+        return wrap('<div class="xs-rails' + (hasRightRail ? '' : ' xs-rails-2col') + '">' + left +
+            '<main class="xs-center" data-region="main">' + header + ctx.headerAdHtml + mainHtml + ctx.footerAdHtml + '</main>' +
+            (hasRightRail ? '<aside class="xs-right" data-region="aside">' + ctx.webringBars + asideHtml + '</aside>' : '') +
+            '</div>' + ctx.footerHtml);
+    }
+    if (shell === 'grid') {
+        const avatarHtml = avatar('');
+        const header = banner('ip-banner') +
+            '<div class="ip-head' + (avatarHtml ? '' : ' ip-head-no-avatar') + '">' +
+            (avatarHtml ? '<div class="ip-ring">' + avatarHtml + '</div>' : '') +
+            '<div class="min-w-0">' +
+            '<div class="flex flex-wrap items-center gap-3">' + logoImg('') + '<h1 class="text-xl font-bold">' + esc(handle || profile.displayName) + '</h1>' + addFriend('tpl-btn-solid') + jsonLink + '</div>' +
+            '<div class="mt-3">' + stats([[postCount, 'posts'], [photoCount, 'photos'], [friendCount, 'friends']]) + '</div>' +
+            '<p class="font-bold mt-3">' + name + '</p>' +
+            (profile.tagline ? '<p class="text-sm tpl-muted">' + esc(profile.tagline) + '</p>' : '') +
+            (profile.bio ? '<p class="text-sm mt-1 whitespace-pre-line">' + esc(profile.bio) + '</p>' : '') +
+            meta() + interests + '<p class="mt-2.5">' + didChip + '</p></div></div>';
+        const highlights = ctx.albums.length
+            ? '<div class="ip-highlights" data-region="highlights">' + ctx.albums.map((a) => {
+                const cover = albumCover(a);
+                return '<a href="' + albumHref(a) + '"><span class="ip-bubble">' + (cover ? '<img src="' + safeUrl(cover) + '" alt="" />' : '') + '</span>' + esc(a.title) + '</a>';
+            }).join('') + '</div>'
+            : '';
+        return wrap('<div class="ip-page">' + ctx.webringBars + header + highlights + tabs('', rendered) + ctx.headerAdHtml +
+            '<div data-region="main">' + mainHtml + '</div><div data-region="aside">' + asideHtml + '</div>' + ctx.footerAdHtml + ctx.footerHtml + '</div>');
+    }
+    // reel
+    const likeCount = ctx.endorsementCount;
+    const header = '<div class="tt-head">' + logoImg('') + avatar('') +
+        '<h1>' + esc(handle || profile.displayName) + '</h1>' +
+        '<p class="text-sm font-semibold">' + name + '</p>' +
+        (profile.tagline ? '<p class="text-xs tpl-muted">' + esc(profile.tagline) + '</p>' : '') +
+        stats([[friendCount, 'Friends'], [likeCount, 'Likes'], [postCount, 'Posts']]) +
+        '<div class="tt-actions-row flex flex-wrap justify-center gap-2">' + addFriend('tpl-btn-solid') + jsonLink + '</div>' +
+        (profile.bio ? '<p class="text-sm max-w-md whitespace-pre-line">' + esc(profile.bio) + '</p>' : '') +
+        meta() + interests + '<p class="mt-1">' + didChip + '</p></div>';
+    return wrap('<div class="tt-page">' + ctx.webringBars + banner('tt-banner') +
+        '<div class="tt-layout">' + header +
+        '<div class="tt-main">' + ctx.headerAdHtml + '<div data-region="main">' + mainHtml + '</div><div data-region="aside">' + asideHtml + '</div>' + ctx.footerAdHtml + '</div></div>' +
+        ctx.footerHtml + '</div>');
+};
+      const allowedThemes = ["neo-webring","minimal-zine","cyber-terminal","cozy-scrapbook","facepace","tweetdeck","xtraspecial","instapick","tiktalk"];
+      const activeTheme = allowedThemes.includes(profile.theme) && TEMPLATES[profile.theme] ? profile.theme : 'neo-webring';
+      const template = TEMPLATES[activeTheme];
+      document.body.className = 'theme-' + activeTheme + ' shell-' + template.shell + (template.light ? ' tpl-light' : '') + ' min-h-screen antialiased pb-20';
+      applyAppearance(profile.appearance);
+
+      function buildDeepLink(action, targetUrl, title, mediaUrl, category) {
+        const params = new URLSearchParams();
+        params.set('action', action);
+        params.set('targetUrl', String(targetUrl || ''));
+        if (title) params.set('title', String(title));
+        params.set('authorUrl', String(profile.siteUrl || ''));
+        params.set('authorName', String(profile.displayName || ''));
+        if (mediaUrl) params.set('mediaUrl', String(mediaUrl));
+        if (category) params.set('category', String(category));
+        return esc('webring://interact?' + params.toString());
+      }
+
+      function getEndorsementsFor(canonicalUrl) {
+        return (connections.endorsements || []).filter(e => e.targetCanonicalUrl === canonicalUrl);
+      }
+
+      function getCommentsFor(canonicalUrl) {
+        const fromEndorsements = getEndorsementsFor(canonicalUrl).filter(e => e.type === 'comment');
+        const fromOwn = (items.items || [])
+          .filter(i => i.type === 'comment' && i.targetUrl === canonicalUrl)
+          .map(i => ({
+            authorSiteUrl: profile.siteUrl,
+            authorName: profile.displayName,
+            commentary: i.commentary,
+            sourceItemUrl: i.canonicalUrl,
+            createdAt: i.createdAt
+          }));
+        const seen = new Set();
+        return [...fromEndorsements, ...fromOwn].filter(c => {
+          if (seen.has(c.sourceItemUrl)) return false;
+          seen.add(c.sourceItemUrl);
+          return true;
+        });
+      }
+
+      window.toggleLiveCommentThread = function(containerId, canonicalUrl) {
+        const el = document.getElementById(containerId);
+        if (!el) return;
+        if (!el.classList.contains('hidden')) {
+          el.classList.add('hidden');
+          el.innerHTML = '';
+          return;
+        }
+        el.classList.remove('hidden');
+        const cfg = profile.commentConfig || {};
+        if (cfg.provider === 'giscus' && cfg.giscusRepo) {
+          const script = document.createElement('script');
+          script.src = 'https://giscus.app/client.js';
+          script.setAttribute('data-repo', cfg.giscusRepo);
+          if (cfg.giscusRepoId) script.setAttribute('data-repo-id', cfg.giscusRepoId);
+          script.setAttribute('data-category', cfg.giscusCategory || 'General');
+          if (cfg.giscusCategoryId) script.setAttribute('data-category-id', cfg.giscusCategoryId);
+          script.setAttribute('data-mapping', 'specific');
+          script.setAttribute('data-term', canonicalUrl);
+          script.setAttribute('data-reactions-enabled', '1');
+          script.setAttribute('data-emit-metadata', '0');
+          script.setAttribute('data-theme', template.light ? 'light' : 'dark');
+          script.crossOrigin = 'anonymous';
+          script.async = true;
+          el.innerHTML = '';
+          el.appendChild(script);
+        } else if (cfg.provider === 'utterances' && cfg.giscusRepo) {
+          const script = document.createElement('script');
+          script.src = 'https://utteranc.es/client.js';
+          script.setAttribute('repo', cfg.giscusRepo);
+          script.setAttribute('issue-term', canonicalUrl);
+          script.setAttribute('theme', template.light ? 'github-light' : 'github-dark');
+          script.crossOrigin = 'anonymous';
+          script.async = true;
+          el.innerHTML = '';
+          el.appendChild(script);
+        } else {
+          el.innerHTML = '<p class="text-xs opacity-75">Configure your GitHub repository in Webring Studio Publish Settings to enable live Giscus / Utterances threads.</p>';
+        }
+      };
+
+      // Ring bars. Prev / Next / Random are baked in at publish; on click they re-read the ring's
+      // hub so removed or hidden sites are skipped, falling back to the baked link on any failure.
+      const webringBars = (connections.webrings || []).map((ring, ringIndex) => {
+        const count = typeof ring.memberCount === 'number' ? ring.memberCount : 3;
+        const homeHref = safeUrl(ring.directoryUrl || ring.hubUrl);
+        const single = ring.prevSiteUrl && ring.prevSiteUrl === ring.nextSiteUrl;
+        const navLink = (nav, href, label, extra) =>
+          '<a href="' + safeUrl(href) + '" data-ring-nav="' + nav + '" data-ring-index="' + ringIndex + '"' + (extra || '') + ' rel="noopener noreferrer" class="hover:underline">' + label + '</a>';
+        // Random lands on a member saved at publish (never the hub's JSON), so it still works
+        // in the preview and when the hub can't be read
+        const rotation = ringRotation(ring);
+        const randomHref = rotation[0] || ring.directoryUrl;
+        const links = count <= 1
+          ? ''
+          : single
+            ? navLink('next', ring.nextSiteUrl, 'Neighbour →')
+            : (ring.prevSiteUrl ? navLink('prev', ring.prevSiteUrl, '← Prev Site') : '') +
+              (count > 2 && randomHref
+                ? navLink('random', randomHref, 'Random', rotation.length ? ' data-ring-random="' + esc(rotation.join(' ')) + '"' : '')
+                : '') +
+              (ring.nextSiteUrl ? navLink('next', ring.nextSiteUrl, 'Next Site →') : '');
+        return `
+        <div class="card-surface rounded-xl px-4 py-2.5 mb-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div class="flex items-center gap-2">
+            <span class="accent-soft px-2 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 font-semibold">WEBRING</span>
+            <a href="${homeHref}" target="_blank" rel="noopener noreferrer" class="font-bold hover:underline">${esc(ring.name)}</a>
+            <span class="opacity-70 hidden sm:inline">— ${esc(ring.description || '')}</span>
+          </div>
+          <div class="flex items-center gap-3 font-medium">
+            ${links}
+            <a href="${buildDeepLink('join-ring', ring.hubUrl, ring.name)}" class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 hover:bg-emerald-500/30">Join Ring</a>
+          </div>
+        </div>
+      `;
+      }).join('');
+
+      // Hub-supplied addresses are untrusted: absolute https only, no credentials
+      function ringSiteUrl(value) {
+        try {
+          const u = new URL(String(value || ''));
+          if (u.protocol !== 'https:' || u.username || u.password) return null;
+          return u.origin + u.pathname.replace(/\/+$/, '');
+        } catch (e) {
+          return null;
+        }
+      }
+
+      // The other members saved at publish, filtered like hub addresses
+      function ringRotation(ring) {
+        const me = ringSiteUrl(profile.siteUrl);
+        const urls = [];
+        (Array.isArray(ring.rotationUrls) ? ring.rotationUrls : []).forEach(function(value) {
+          const url = ringSiteUrl(value);
+          if (url && url !== me && urls.indexOf(url) === -1) urls.push(url);
+        });
+        return urls;
+      }
+
+      function pickRandom(list) {
+        return list.length ? list[Math.floor(Math.random() * list.length)] : null;
+      }
+
+      async function fetchRingHub(hubUrl) {
+        const controller = new AbortController();
+        const timer = setTimeout(function() { controller.abort(); }, 2000);
+        try {
+          const res = await fetch(hubUrl, { credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store', signal: controller.signal });
+          if (!res.ok) return null;
+          const text = await res.text();
+          if (text.length > 1000000) return null;
+          const doc = JSON.parse(text);
+          if (!doc || !Array.isArray(doc.members) || doc.status === 'closed') return null;
+          return doc;
+        } catch (e) {
+          return null;
+        } finally {
+          clearTimeout(timer);
+        }
+      }
+
+      root.addEventListener('click', async function(ev) {
+        const anchor = ev.target && ev.target.closest ? ev.target.closest('a[data-ring-nav]') : null;
+        if (!anchor) return;
+        const ring = (connections.webrings || [])[Number(anchor.getAttribute('data-ring-index'))];
+        const hubUrl = ring ? ringSiteUrl(ring.hubUrl) : null;
+        if (!hubUrl) return;
+        ev.preventDefault();
+        const nav = anchor.getAttribute('data-ring-nav');
+        const fallback = anchor.getAttribute('href');
+        let target = null;
+        const doc = await fetchRingHub(ring.hubUrl);
+        if (doc) {
+          const me = ringSiteUrl(profile.siteUrl);
+          const rotation = [];
+          doc.members.forEach(function(m) {
+            const url = m ? ringSiteUrl(m.siteUrl) : null;
+            if (url && (m.inRotation !== false || url === me) && rotation.indexOf(url) === -1) rotation.push(url);
+          });
+          const others = rotation.filter(function(u) { return u !== me; });
+          const idx = rotation.indexOf(me);
+          if (nav === 'random') {
+            target = pickRandom(others);
+          } else if (idx !== -1 && rotation.length > 1) {
+            const step = nav === 'prev' ? -1 : 1;
+            target = rotation[(idx + step + rotation.length) % rotation.length];
+          }
+        }
+        if (!target && nav === 'random') target = pickRandom(ringRotation(ring));
+        const destination = target || fallback;
+        if (destination && destination.charAt(0) !== '#') window.location.assign(destination);
+      });
+
+      function renderPhotoCard(photo, album, extraClass) {
+        const likes = getEndorsementsFor(photo.canonicalUrl);
+        return `
+          <div class="card-surface rounded-xl overflow-hidden flex flex-col justify-between ${extraClass || ''}">
+            <div>
+              <a href="${safeUrl(photo.url)}" target="_blank" rel="noopener noreferrer" data-lightbox data-photo-id="${esc(photo.id)}" class="block aspect-[4/3] overflow-hidden bg-black/20">
+                <img src="${safeUrl(photo.thumbUrl || photo.url)}" alt="${esc(photo.altText || photo.caption)}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300" />
+              </a>
+              <div class="p-3.5">
+                ${photo.caption ? `<p class="text-sm font-medium mb-1">${esc(photo.caption)}</p>` : ''}
+                <div class="flex flex-wrap gap-1 mb-2">
+                  ${(photo.tags || []).map(t => `<span class="text-[11px] opacity-70">#${esc(t)}</span>`).join(' ')}
+                </div>
+                ${likes.length > 0 ? `
+                  <div class="text-[11px] opacity-80 bg-pink-500/10 border border-pink-500/20 rounded px-2 py-1 mb-2">
+                    ♥ Liked/Shared by ${likes.map(l => esc(l.authorName)).join(', ')}
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+            <div class="px-3.5 pb-3 pt-1 flex items-center justify-between border-t border-white/10 text-xs">
+              <a href="${safeUrl(photo.canonicalUrl)}" class="opacity-60 hover:opacity-100" title="Canonical Schema Index">Index ID</a>
+              <div class="flex gap-2">
+                <a href="${buildDeepLink('like', photo.canonicalUrl, photo.caption || album.title, photo.url, 'photo')}" class="px-2.5 py-1 rounded bg-pink-500/20 text-pink-300 hover:bg-pink-500/30 font-medium">♥ Like</a>
+                <a href="${buildDeepLink('share', photo.canonicalUrl, photo.caption || album.title, photo.url, 'photo')}" class="accent-soft px-2.5 py-1 rounded bg-indigo-500/20 text-indigo-300 hover:bg-indigo-500/30 font-medium">↻ Share</a>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderAlbum(album, style) {
+        const carousel = style === 'carousel';
+        const photosHtml = (album.photos || [])
+          .map(photo => renderPhotoCard(photo, album, carousel ? 'shrink-0 w-64 snap-start' : ''))
+          .join('');
+        return `
+          <div class="mb-8">
+            <div class="flex items-start justify-between gap-4 mb-3">
+              <div class="min-w-0 flex-1">
+                <h3 class="text-xl font-bold">${esc(album.title)}</h3>
+                ${album.description ? `<div class="prose-block album-description text-sm opacity-90">${renderMarkdown(album.description)}</div>` : ''}
+              </div>
+              <a href="${buildDeepLink('share', album.canonicalUrl, album.title, album.coverUrl, 'photo')}" class="accent-soft shrink-0 text-xs px-3 py-1 rounded-lg bg-indigo-500/20 text-indigo-300 hover:bg-indigo-500/30">Share Album</a>
+            </div>
+            <div class="${carousel ? 'flex gap-4 overflow-x-auto snap-x pb-2' : 'grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4'}">
+              ${photosHtml}
+            </div>
+          </div>
+        `;
+      }
+
+      // Albums are posted to the feed unless turned off, and shown as a card unless set to expanded
+      const albumPosted = (a) => a.postToFeed !== false;
+      const albumShownExpanded = (a) => a.display === 'expanded';
+      const albumCover = (a) => a.coverUrl || ((a.photos || [])[0] ? (a.photos[0].thumbUrl || a.photos[0].url) : '');
+      const albumPhotoTotal = (a) => (a.photos || []).length;
+      // "5 photos", and with more=true the count hidden behind the peek: "5 photos · +2 more"
+      const albumPhotosLabel = (a, more) => {
+        const n = albumPhotoTotal(a);
+        return n + (n === 1 ? ' photo' : ' photos') + (more && n > 3 ? ' · +' + (n - 3) + ' more' : '');
+      };
+      const albumHref = (a) => a.pageUrl ? safeUrl(a.pageUrl) : '#photos';
+
+      // Cover large on the left, two more photos stacked on the right, "+N" on the last tile
+      function albumPeek(album) {
+        const photos = album.photos || [];
+        const cover = albumCover(album);
+        // The two side tiles come from the photos that are not already the cover
+        const side = photos.filter(p => (p.thumbUrl || p.url) !== cover && p.url !== cover).slice(0, 2).map(p => p.thumbUrl || p.url);
+        const extra = photos.length - 3;
+        const tiles = [];
+        if (cover) tiles.push('<span class="album-tile album-tile-cover"><img src="' + safeUrl(cover) + '" alt="" loading="lazy" /></span>');
+        side.forEach(function(src, i) {
+          tiles.push('<span class="album-tile"><img src="' + safeUrl(src) + '" alt="" loading="lazy" />' +
+            (extra > 0 && i === side.length - 1 ? '<span class="album-plus">+' + extra + '</span>' : '') + '</span>');
+        });
+        if (!tiles.length) tiles.push('<span class="album-tile album-tile-blank"></span>');
+        return '<a href="' + albumHref(album) + '" class="album-peek album-peek-' + Math.min(tiles.length, 3) + '" data-album-link="' + esc(album.id) + '">' + tiles.join('') + '</a>';
+      }
+
+      function renderAlbumCard(album) {
+        const cover = albumCover(album);
+        return '<a class="album-card" href="' + albumHref(album) + '" data-album-link="' + esc(album.id) + '">' +
+          '<span class="album-card-cover">' + (cover ? '<img src="' + safeUrl(cover) + '" alt="" loading="lazy" />' : '<span class="album-card-blank"></span>') + '</span>' +
+          '<span class="album-card-title">' + esc(album.title) + '</span>' +
+          '<span class="album-card-count">' + albumPhotosLabel(album, false) + '</span></a>';
+      }
+
+      function renderAlbumPost(album) {
+        const whenHtml = relTimeTag(album.createdAt);
+        const when = whenHtml ? ' · ' + whenHtml : '';
+        return '<div class="card-surface rounded-xl p-4 md:col-span-2 album-post">' +
+          '<p class="text-xs opacity-70 mb-2">' + esc(profile.displayName) + ' posted an album' + when + '</p>' +
+          albumPeek(album) +
+          '<p class="font-bold mt-2">' + esc(album.title) + '</p>' +
+          '<a href="' + albumHref(album) + '" class="text-sm underline">Open album →</a></div>';
+      }
+
+      // Items plus posted albums, newest first. Albums count as posts, so a kind filter without posts leaves them out.
+      function timelineEntries(list, kinds, limit) {
+        const wanted = !kinds || !kinds.length || kinds.indexOf('post') !== -1;
+        let entries = kinds && kinds.length ? list.filter(i => kinds.indexOf(i.type) !== -1) : list.slice();
+        if (wanted) {
+          allAlbums.filter(albumPosted).forEach(function(a) {
+            entries.push({ type: 'album', id: 'album-' + a.id, createdAt: a.createdAt, album: a });
+          });
+        }
+        const time = (e) => { const t = Date.parse(e.createdAt); return isNaN(t) ? 0 : t; };
+        entries = entries.map((e, i) => ({ e: e, i: i })).sort((x, y) => (time(y.e) - time(x.e)) || (x.i - y.i)).map(x => x.e);
+        return limit ? entries.slice(0, limit) : entries;
+      }
+
+      // A post whose title is just its opening Markdown heading shows the heading only
+      function titleIsOpeningHeading(item) {
+        if (item.type !== 'post') return false;
+        const first = String(item.commentary || '').trim().split('\n')[0];
+        return /^#{1,6}\s/.test(first) && markdownToPlainText(first) === item.title;
+      }
+
+      // "edited" next to an item that changed after it was first published
+      function editedNote(item) {
+        const d = item.updatedAt ? new Date(item.updatedAt) : null;
+        if (!d || isNaN(d.getTime())) return '';
+        return ' • <span class="item-edited" title="Edited ' + esc(d.toLocaleString()) + '">edited</span>';
+      }
+
+      // Events and asks/offers are posts with optional event / listing details
+      function eventWhen(ev) {
+        var s = new Date(ev.startsAt);
+        var e = ev.endsAt ? new Date(ev.endsAt) : null;
+        if (isNaN(s.getTime())) return '';
+        if (ev.allDay) {
+          var o = { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' };
+          return s.toLocaleDateString(undefined, o) + (e && String(ev.endsAt).slice(0, 10) !== String(ev.startsAt).slice(0, 10) ? ' – ' + e.toLocaleDateString(undefined, o) : ' (all day)');
+        }
+        var t = s.toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+        if (!e || isNaN(e.getTime())) return t;
+        return t + ' – ' + (e.toDateString() === s.toDateString()
+          ? e.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' })
+          : e.toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }));
+      }
+      function eventBlock(item) {
+        var ev = item.type === 'post' && item.event && typeof item.event === 'object' ? item.event : null;
+        if (!ev || !ev.startsAt) return '';
+        return '<div class="item-event text-sm rounded-lg px-3 py-2 mb-3 bg-cyan-500/10 border border-cyan-500/30">' +
+          '<p>📅 ' + esc(eventWhen(ev)) + '</p>' +
+          (ev.location ? '<p>📍 ' + esc(ev.location) + '</p>' : '') +
+          (ev.url ? '<p>🔗 <a href="' + safeUrl(ev.url) + '" target="_blank" rel="noopener noreferrer" class="underline">Event link</a></p>' : '') +
+          '</div>';
+      }
+      function vouchBlock(item) {
+        var v = item.type === 'post' && item.vouch && typeof item.vouch === 'object' ? item.vouch : null;
+        if (!v || !v.subjectDid || !v.subjectSiteUrl) return '';
+        var name = v.subjectName || '';
+        if (!name && Array.isArray(connections && connections.friends)) {
+          var f = connections.friends.find(function (c) { return c.did === v.subjectDid || String(c.siteUrl || '').replace(/[/]+$/, '') === String(v.subjectSiteUrl).replace(/[/]+$/, ''); });
+          if (f && f.displayName) name = f.displayName;
+        }
+        if (!name) {
+          try { name = new URL(v.subjectSiteUrl).hostname; } catch (e) { name = v.subjectDid; }
+        }
+        var detail = v.kind === 'skill' ? 'skill: ' + (v.skill || '') : v.kind === 'worked-with' ? 'worked with' : 'met';
+        return '<div class="item-vouch text-sm rounded-lg px-3 py-2 mb-3 bg-teal-500/10 border border-teal-500/30">' +
+          '<p>🤝 Vouches for <a href="' + safeUrl(v.subjectSiteUrl) + '" target="_blank" rel="noopener noreferrer" class="underline font-semibold">' + esc(name) + '</a>: ' + esc(detail) + '</p>' +
+          '</div>';
+      }
+      function postLabel(item) {
+        if (item.type === 'post' && item.event) return '📅 Event';
+        if (item.type === 'post' && item.listing) {
+          return (item.listing.kind === 'ask' ? '🙋 Ask' : '🎁 Offer') + (item.listing.status === 'closed' ? ' · closed' : '');
+        }
+        if (item.type === 'post' && item.vouch) return '🤝 Vouch';
+        return item.type === 'post' ? '📝 Wall Post' : String(item.type);
+      }
+
+      function renderItem(item) {
+        const badgeColor = item.type === 'post'
+          ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30'
+          : item.type === 'like'
+          ? 'bg-pink-500/20 text-pink-300'
+          : item.type === 'recommendation'
+          ? 'bg-amber-500/20 text-amber-300'
+          : item.type === 'comment'
+          ? 'bg-purple-500/20 text-purple-300'
+          : 'bg-sky-500/20 text-sky-300';
+        const endorsements = getEndorsementsFor(item.canonicalUrl).filter(e => e.type !== 'comment');
+        const comments = getCommentsFor(item.canonicalUrl);
+        const isSelfPost = item.type === 'post' && (!item.targetUrl || item.targetUrl === item.canonicalUrl);
+        const liveContainerId = 'live-comments-' + esc(item.id);
+        const hasLiveProvider = profile.commentConfig && profile.commentConfig.provider && profile.commentConfig.provider !== 'none';
+
+        return `
+          <div class="card-surface rounded-xl p-4 flex flex-col justify-between ${item.type === 'post' ? 'md:col-span-2' : ''}">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-xs uppercase tracking-wider font-bold px-2.5 py-0.5 rounded-full ${badgeColor}">${esc(postLabel(item))}</span>
+                <span class="text-xs opacity-60">${relTimeTag(item.createdAt)}${item.createdAt && item.category ? ' · ' : ''}${esc(item.category)} ${item.rating && item.type !== 'post' && item.type !== 'comment' ? '• ' + '★'.repeat(Math.min(5, Math.max(1, Number(item.rating) || 5))) : ''}${editedNote(item)}</span>
+              </div>
+              ${item.mediaUrl ? `<img src="${safeUrl(item.mediaUrl)}" class="w-full ${item.type === 'post' ? 'max-h-80' : 'h-40'} object-cover rounded-lg mb-3" />` : ''}
+              ${titleIsOpeningHeading(item) ? '' : `<h4 class="font-bold text-base mb-1">
+                ${isSelfPost ? `<span>${esc(item.title)}</span>` : `<a href="${safeUrl(item.targetUrl)}" target="_blank" rel="noopener noreferrer" class="hover:underline">${esc(item.title)} ↗</a>`}
+              </h4>`}
+              ${item.targetAuthorName ? `<p class="text-xs opacity-70 mb-2">${item.type === 'comment' ? 'Replying to' : 'Source'}: <a href="${safeUrl(item.targetAuthorUrl || item.targetUrl)}" target="_blank" rel="noopener noreferrer" class="underline">${esc(item.targetAuthorName)}</a></p>` : ''}
+              ${eventBlock(item)}
+              ${vouchBlock(item)}
+              ${item.commentary ? `<div class="prose-block post-body text-sm opacity-90 mb-3">${renderMarkdown(item.commentary)}</div>` : ''}
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                ${(item.tags || []).map(t => `<span class="text-xs px-2 py-0.5 rounded bg-white/5 opacity-75">#${esc(t)}</span>`).join('')}
+              </div>
+              ${endorsements.length > 0 ? `
+                <div class="text-xs opacity-85 bg-emerald-500/10 border border-emerald-500/20 rounded px-2.5 py-1.5 mb-3">
+                  ↻ Endorsed by ${endorsements.map(e => esc(e.authorName)).join(', ')}
+                </div>
+              ` : ''}
+              ${comments.length > 0 ? `
+                <div class="mt-3 mb-3 pt-2.5 border-t border-white/10 space-y-2">
+                  <p class="text-xs font-bold opacity-80">💬 Comments (${comments.length})</p>
+                  ${comments.map(c => `
+                    <div class="p-2.5 rounded-lg bg-black/20 border border-white/10 text-xs space-y-1">
+                      <div class="flex items-center justify-between">
+                        <a href="${safeUrl(c.authorSiteUrl)}" target="_blank" rel="noopener noreferrer" class="accent-text font-bold text-indigo-300 hover:underline">${esc(c.authorName)}</a>
+                      </div>
+                      <p class="opacity-90 whitespace-pre-line">${esc(c.commentary || '')}</p>
+                    </div>
+                  `).join('')}
+                </div>
+              ` : ''}
+              <div id="${liveContainerId}" class="hidden mt-3 mb-3 p-3 rounded-xl bg-black/30 border border-indigo-500/30"></div>
+            </div>
+            <div class="pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span class="flex items-center gap-3">
+                <a href="${safeUrl(item.canonicalUrl)}" class="opacity-60 hover:opacity-100">Schema URI</a>
+                <button type="button" data-open-post="${esc(item.id)}" class="opacity-70 hover:opacity-100 font-medium" aria-label="Open post">⤢ Open</button>
+              </span>
+              <div class="flex flex-wrap gap-2">
+                <a href="${buildDeepLink('like', item.canonicalUrl, item.title, item.mediaUrl, item.category)}" class="px-2.5 py-1 rounded bg-pink-500/20 text-pink-300 hover:bg-pink-500/30 font-medium">♥ Like</a>
+                <a href="${buildDeepLink('comment', item.canonicalUrl, item.title, item.mediaUrl, 'comment')}" class="px-2.5 py-1 rounded bg-emerald-500/20 text-emerald-300 hover:bg-emerald-500/30 font-medium">💬 Comment</a>
+                <a href="${buildDeepLink('share', item.targetUrl, item.title, item.mediaUrl, item.category)}" class="accent-soft px-2.5 py-1 rounded bg-indigo-500/20 text-indigo-300 hover:bg-indigo-500/30 font-medium">↻ Re-Share</a>
+                ${hasLiveProvider ? `<button data-container="${liveContainerId}" data-canonical="${esc(item.canonicalUrl)}" data-action="live-thread" class="px-2.5 py-1 rounded bg-purple-500/20 text-purple-300 hover:bg-purple-500/30 font-medium">💬 Live Thread</button>` : ''}
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      // Friends' avatars only from their own site over https; otherwise a local placeholder (src/shared/avatar.ts)
+
+      function safeAvatarUrl(avatarUrl, siteUrl) {
+        if (!avatarUrl || !siteUrl) return null;
+        try {
+          var avatar = new URL(avatarUrl);
+          var site = new URL(siteUrl);
+          if (avatar.protocol !== 'https:') return null;
+          if (avatar.origin !== site.origin) return null;
+          return avatar.href;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function localAvatarDataUri(seed) {
+        var text = String(seed || '');
+        var host = text;
+        try { host = new URL(text).hostname; } catch (e) {}
+        var first = host.replace(/^www\./i, '').charAt(0).toUpperCase();
+        var label = /^[A-Z0-9]$/.test(first) ? first : '?';
+        var hash = 0;
+        for (var i = 0; i < text.length; i++) hash = (hash * 31 + text.charCodeAt(i)) >>> 0;
+        var hue = hash % 360;
+        var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="32" fill="hsl(' + hue + ',55%,38%)"/><text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="28" font-weight="700">' + label + '</text></svg>';
+        return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+      }
+
+      function renderFriend(friend) {
+        return `
+          <a href="${safeUrl(friend.siteUrl)}" target="_blank" rel="noopener noreferrer" class="card-surface rounded-xl p-3.5 flex items-center gap-3 hover:border-indigo-400/50 transition">
+            <img src="${esc(safeAvatarUrl(friend.avatarUrl, friend.siteUrl) || localAvatarDataUri(friend.siteUrl))}" referrerpolicy="no-referrer" alt="" class="w-12 h-12 rounded-full object-cover border border-white/20" />
+            <div class="min-w-0 flex-1">
+              <h4 class="font-bold text-sm truncate">${esc(friend.displayName)}</h4>
+              <p class="text-xs opacity-70 truncate">${esc(friend.siteUrl)}</p>
+              <div class="flex flex-wrap gap-1 mt-1">
+                ${(friend.relationship || []).map(rel => `<span class="accent-soft text-[10px] px-1.5 py-0.5 rounded bg-indigo-500/20 text-indigo-300">${esc(rel)}</span>`).join('')}
+              </div>
+            </div>
+          </a>
+        `;
+      }
+
+      function renderAdSlot(slotId, label) {
+        const adsCfg = profile.adsAddon;
+        if (!adsCfg || !adsCfg.enabled || !adsCfg.publisherId || !/^[0-9]{5,20}$/.test(String(slotId || '').trim())) {
+          return '';
+        }
+        const cleanClient = esc(adsCfg.publisherId);
+        const cleanSlot = esc(String(slotId).trim());
+        return `
+          <div class="card-surface rounded-xl p-3 mb-8 text-center overflow-hidden" data-ad-position="${esc(label)}">
+            <p class="text-[10px] uppercase tracking-wider opacity-50 mb-1.5">Sponsored • ${esc(label)}</p>
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-client="${cleanClient}"
+                 data-ad-slot="${cleanSlot}"
+                 data-ad-format="auto"
+                 data-full-width-responsive="true"></ins>
+          </div>
+        `;
+      }
+
+      const headerAdHtml = renderAdSlot(profile.adsAddon && profile.adsAddon.headerSlotId, 'Profile Banner Slot');
+      const inFeedAdHtml = renderAdSlot(profile.adsAddon && profile.adsAddon.inFeedSlotId, 'In-Feed Slot');
+      const footerAdHtml = renderAdSlot(profile.adsAddon && profile.adsAddon.footerSlotId, 'Footer Slot');
+
+      // Page blocks (Site Design). A block's title replaces the default heading; an empty title hides it.
+      let photosAnchorUsed = false;
+      function section(block, defaultTitle, inner) {
+        const title = typeof block.title === 'string' ? block.title : defaultTitle;
+        // The first albums section is where "Albums" links from friends land
+        const anchorId = block.type === 'albums' && !photosAnchorUsed ? (photosAnchorUsed = true, ' id="photos"') : '';
+        return '<section class="mb-12"' + anchorId + ' data-block="' + esc(block.type) + '">' +
+          (title ? '<h2 class="text-2xl font-bold mb-4 flex items-center gap-2">' + esc(title) + '</h2>' : '') +
+          inner + '</section>';
+      }
+      const emptyNote = (text) => '<p class="opacity-60 text-sm">' + esc(text) + '</p>';
+      const allItems = items.items || [];
+      const allAlbums = albums.albums || [];
+      const allFriends = connections.friends || [];
+      const linkButtons = (links, rel) => '<div class="flex flex-wrap gap-3">' + (links || [])
+        .filter(l => l && l.url)
+        .map(l => '<a href="' + safeUrl(l.url) + '" target="_blank" rel="noopener noreferrer' + (rel ? ' ' + rel : '') + '" class="accent-solid px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm shadow">' + esc(l.label || l.url) + '</a>')
+        .join('') + '</div>';
+      const commentCfg = profile.commentConfig || {};
+      const hasGuestbook = (commentCfg.provider === 'giscus' || commentCfg.provider === 'utterances') && commentCfg.giscusRepo;
+
+      // The guestbook is a page-wide comment thread, loaded only when a visitor asks for it
+      window.openGuestbook = function() {
+        window.toggleLiveCommentThread('guestbook-thread', profile.siteUrl + '#guestbook');
+      };
+      // The page has no inline event handlers (its CSP forbids them): buttons say what they do in data-action
+      document.addEventListener('click', function(ev) {
+        const button = ev.target && ev.target.closest ? ev.target.closest('[data-action]') : null;
+        if (!button) return;
+        const action = button.getAttribute('data-action');
+        if (action === 'live-thread') {
+          window.toggleLiveCommentThread(button.getAttribute('data-container'), button.getAttribute('data-canonical'));
+        } else if (action === 'guestbook') {
+          window.openGuestbook();
+        }
+      });
+
+      const blockRenderers = {
+        albums: (b) => {
+          const ids = b.options && Array.isArray(b.options.albumIds) && b.options.albumIds.length ? b.options.albumIds : null;
+          const list = ids ? allAlbums.filter(a => ids.includes(a.id)) : allAlbums;
+          const carousel = b.options && b.options.style === 'carousel';
+          const cards = list.filter(a => !albumShownExpanded(a));
+          const cardsHtml = cards.length
+            ? '<div class="mb-8 ' + (carousel ? 'flex gap-4 overflow-x-auto snap-x pb-2 album-cards-row' : 'grid grid-cols-2 md:grid-cols-3 gap-4 album-cards-grid') + '">' + cards.map(renderAlbumCard).join('') + '</div>'
+            : '';
+          const html = cardsHtml + list.filter(albumShownExpanded).map(a => renderAlbum(a, b.options && b.options.style)).join('');
+          return section(b, '📸 Photo Albums', html || emptyNote('No photo albums published yet.'));
+        },
+        items: (b) => {
+          const kinds = b.options && Array.isArray(b.options.kinds) ? b.options.kinds : null;
+          const list = timelineEntries(allItems, kinds, b.options && b.options.limit);
+          return section(b, '✨ Shared Items & Things I Like',
+            '<div class="grid grid-cols-1 md:grid-cols-2 gap-4">' + (list.map(i => i.type === 'album' ? renderAlbumPost(i.album) : renderItem(i)).join('') || emptyNote('Nothing shared here yet.')) + '</div>');
+        },
+        friends: (b) => allFriends.length
+          ? section(b, '🤝 Friends & Connections (' + allFriends.length + ')',
+              '<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">' + allFriends.map(renderFriend).join('') + '</div>')
+          : '',
+        text: (b) => {
+          const markdown = b.options && b.options.markdown;
+          return markdown ? section(b, '', '<div class="card-surface rounded-xl p-5 prose-block">' + renderMarkdown(markdown) + '</div>') : '';
+        },
+        image: (b) => {
+          const o = b.options || {};
+          if (!o.url) return '';
+          const img = '<img src="' + safeUrl(o.url) + '" alt="' + esc(o.alt || '') + '" class="w-full rounded-xl object-cover" />';
+          const linked = o.link ? '<a href="' + safeUrl(o.link) + '" target="_blank" rel="noopener noreferrer">' + img + '</a>' : img;
+          return section(b, '', '<figure class="card-surface rounded-xl overflow-hidden p-2">' + linked +
+            (o.caption ? '<figcaption class="text-sm opacity-80 px-2 pt-2 pb-1">' + esc(o.caption) + '</figcaption>' : '') + '</figure>');
+        },
+        links: (b) => (b.options && (b.options.links || []).length) ? section(b, '', linkButtons(b.options.links, '')) : '',
+        featured: (b) => {
+          const target = b.options && b.options.canonicalUrl;
+          if (!target) return '';
+          const item = allItems.find(i => i.canonicalUrl === target);
+          if (item) return section(b, '⭐ Featured', '<div class="grid grid-cols-1 md:grid-cols-2 gap-4">' + renderItem(item) + '</div>');
+          const album = allAlbums.find(a => a.canonicalUrl === target);
+          if (album) return section(b, '⭐ Featured', '<div class="grid grid-cols-2 md:grid-cols-3 gap-4">' + renderAlbumCard(album) + '</div>');
+          for (const a of allAlbums) {
+            const photo = (a.photos || []).find(p => p.canonicalUrl === target);
+            if (photo) return section(b, '⭐ Featured', '<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">' + renderPhotoCard(photo, a, '') + '</div>');
+          }
+          return '';
+        },
+        contact: (b) => (b.options && (b.options.entries || []).length) ? section(b, '✉️ Contact & Elsewhere', linkButtons(b.options.entries, 'me')) : '',
+        rings: (b) => {
+          const rings = (connections.webrings || []).filter(r => r && r.name && (r.directoryUrl || r.hubUrl));
+          if (!rings.length) return '';
+          const cards = rings.map(r => {
+            const href = safeUrl(r.directoryUrl || r.hubUrl);
+            const count = typeof r.memberCount === 'number' && r.memberCount > 0 ? r.memberCount + ' member' + (r.memberCount === 1 ? '' : 's') : '';
+            return '<a href="' + href + '" target="_blank" rel="noopener noreferrer" class="card-surface rounded-xl p-4 block hover:opacity-90">' +
+              '<span class="accent-soft text-[10px] px-2 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 font-semibold">WEBRING</span>' +
+              '<h3 class="font-bold mt-2">' + esc(r.name) + '</h3>' +
+              (r.description ? '<p class="text-sm opacity-80 mt-1">' + esc(r.description) + '</p>' : '') +
+              (count ? '<p class="text-xs opacity-60 mt-2">' + count + '</p>' : '') +
+            '</a>';
+          }).join('');
+          return section(b, '🔗 Webrings (' + rings.length + ')', '<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">' + cards + '</div>');
+        },
+        guestbook: (b) => hasGuestbook
+          ? section(b, '📖 Guestbook', '<div class="card-surface rounded-xl p-4"><button data-action="guestbook" class="accent-solid px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm font-semibold">Open Guestbook</button><div id="guestbook-thread" class="hidden mt-3"></div></div>')
+          : '',
+      };
+
+      const layout = Array.isArray(profile.layout) ? profile.layout : DEFAULT_LAYOUT;
+      const visibleBlocks = layout
+        .filter(b => b && b.visible !== false && Object.prototype.hasOwnProperty.call(blockRenderers, b.type));
+      const renderedBlocks = visibleBlocks
+        .map(b => blockRenderers[b.type](b))
+        .filter(Boolean);
+      // The in-feed ad slot goes after the first block, as it did between albums and items
+      const blocksHtml = renderedBlocks.length
+        ? renderedBlocks[0] + inFeedAdHtml + renderedBlocks.slice(1).join('')
+        : inFeedAdHtml;
+
+      // Older posts: items.json holds the recent window; signed monthly archives hold the rest and
+      // load on request (in the preview they're embedded, since it can't fetch)
+      const archiveMonths = items.archive && Array.isArray(items.archive.months)
+        ? items.archive.months.filter(m => m && /^\/?api\/archive\/items-\d{4}-\d{2}\.json$/.test(String(m.url)) && /^\d{4}-\d{2}$/.test(String(m.month)))
+        : [];
+      const monthLabel = (month) => {
+        const d = new Date(month + '-01T00:00:00Z');
+        return isNaN(d.getTime()) ? month : d.toLocaleDateString(undefined, { month: 'long', year: 'numeric', timeZone: 'UTC' });
+      };
+      const showsItems = visibleBlocks.some(b => b.type === 'items');
+      const olderPostsHtml = archiveMonths.length && showsItems
+        ? '<section class="mb-12 older-posts" data-archive><h2 class="text-2xl font-bold mb-4">Older posts</h2>' +
+          '<div class="flex flex-wrap gap-2">' + archiveMonths.map(m =>
+            '<button type="button" class="older-month px-3 py-1.5 rounded-lg card-surface text-sm" data-archive-url="' + esc(m.url) + '" data-archive-label="' + esc(monthLabel(m.month)) + '">' +
+            esc(monthLabel(m.month)) + ' <span class="opacity-60">(' + (Number(m.count) || 0) + ')</span></button>').join('') +
+          '</div><div class="older-list mt-4" data-archive-list></div></section>'
+        : '';
+      const archiveView = { renderItem: renderItem, wrapClass: 'grid grid-cols-1 md:grid-cols-2 gap-4' };
+
+      const webringLogoUrl = "data:image/png;base64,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";
+      const footerHtml = `
+        <footer class="text-center text-xs opacity-60 pt-8 border-t border-white/10">
+          <p class="inline-flex items-center justify-center gap-2">${webringLogoUrl ? `<img class="wr-site-logo wr-site-logo-sm" src="${esc(webringLogoUrl)}" alt="Webring" title="Webring Social Media Site" />` : ''}<code>${esc(profile.did)}</code></p>
+        </footer>`;
+
+      // An album's own page: just the album, no profile layout
+      function renderAlbumPage(album) {
+        const back = '<a href="./" class="text-sm underline opacity-80 hover:opacity-100">← Back to ' + esc(profile.displayName) + '\'s page</a>';
+        if (!album) return '<div class="mb-8">' + back + '</div>' + emptyNote('This album is no longer available.');
+        const photos = (album.photos || []).map(photo => renderPhotoCard(photo, album, '')).join('');
+        return '<div class="mb-6">' + back + '</div>' +
+          '<div class="flex items-start justify-between gap-4 mb-4">' +
+            '<div class="min-w-0 flex-1"><h1 class="text-2xl sm:text-3xl font-extrabold">' + esc(album.title) + '</h1>' +
+            (album.description ? '<div class="prose-block album-description text-sm opacity-90">' + renderMarkdown(album.description) + '</div>' : '') +
+            '<p class="text-xs opacity-70 mt-1">' + albumPhotosLabel(album) + '</p></div>' +
+            '<a href="' + buildDeepLink('share', album.canonicalUrl, album.title, album.coverUrl, 'photo') + '" class="accent-soft shrink-0 text-xs px-3 py-1 rounded-lg bg-indigo-500/20 text-indigo-300 hover:bg-indigo-500/30">↻ Share album</a>' +
+          '</div>' +
+          (photos ? '<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mb-8">' + photos + '</div>' : emptyNote('No photos yet.')) +
+          footerHtml;
+      }
+
+      if (typeof window !== 'undefined' && typeof setInterval === 'function') {
+        setInterval(function () {
+          document.querySelectorAll('time.rel-time[data-iso]').forEach(function (el) {
+            const iso = el.getAttribute('data-iso') || '';
+            const rel = formatRelativeTime(iso);
+            if (rel && el.textContent !== rel) el.textContent = rel;
+          });
+        }, 60000);
+      }
+
+      if (window.__WEBRING_ALBUM_ID__) {
+        root.innerHTML = renderAlbumPage(allAlbums.find(a => a.id === window.__WEBRING_ALBUM_ID__));
+      } else if (template.shell !== 'stack') {
+        root.innerHTML = renderTemplatePage({
+          shell: template.shell, profile, albums: allAlbums, items: allItems, friends: allFriends,
+          endorsementCount: (connections.endorsements || []).length, layout: visibleBlocks,
+          blockRenderers, section, emptyNote, albumHref, albumCover, albumShownExpanded, albumPhotoTotal, albumPhotosLabel, albumPeek, renderAlbumPost, timelineEntries, esc, safeUrl, buildDeepLink, getEndorsementsFor, getCommentsFor, renderMarkdown, markdownToPlainText, relTimeTag,
+          hasLiveProvider: Boolean(commentCfg.provider && commentCfg.provider !== 'none'),
+          webringBars, headerAdHtml, inFeedAdHtml, footerAdHtml, footerHtml, olderPostsHtml, archiveView, webringLogoUrl
+        });
+      } else {
+        const stackHasBannerAndAvatar = Boolean(profile.bannerUrl && profile.avatarUrl);
+        const stackRawHandle = String(profile.handle || '').trim();
+        const stackHandle = stackRawHandle ? (stackRawHandle.startsWith('@') ? stackRawHandle : '@' + stackRawHandle) : '';
+        const stackHasMeta = Boolean(profile.location || profile.atprotoHandle || (profile.customLinks && profile.customLinks.length));
+        const stackHasBody = Boolean(profile.bio || (profile.interests && profile.interests.length) || stackHasMeta);
+        root.innerHTML = `
+        ${webringBars}
+        <div class="card-surface rounded-2xl overflow-hidden mb-8 shadow-xl">
+          ${profile.bannerUrl ? `<div class="profile-banner h-44 sm:h-60 w-full overflow-hidden bg-slate-800"><img src="${safeUrl(profile.bannerUrl)}" class="w-full h-full object-cover" /></div>` : ''}
+          <div class="p-5 sm:p-8 flex flex-col sm:flex-row sm:items-end justify-between gap-5 ${stackHasBannerAndAvatar ? '-mt-14 sm:-mt-16' : ''}">
+            <div class="flex flex-col sm:flex-row sm:items-end gap-4 sm:gap-5 min-w-0">
+              ${profile.avatarUrl ? `<img src="${safeUrl(profile.avatarUrl)}" class="profile-avatar w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover border-4 border-slate-900 shadow-lg bg-slate-800 shrink-0" />` : ''}
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  ${webringLogoUrl ? `<img class="wr-site-logo" src="${esc(webringLogoUrl)}" alt="Webring" title="Webring Social Media Site" />` : ''}
+                  <h1 class="text-2xl sm:text-3xl font-extrabold">${esc(profile.displayName)}</h1>
+                  ${stackHandle ? `<span class="text-sm opacity-70">${esc(stackHandle)}</span>` : ''}
+                  <span class="text-xs px-2.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 font-mono break-all" title="Verified Ed25519 DID Identity">${esc(profile.did)}</span>
+                </div>
+                ${profile.tagline ? `<p class="text-sm opacity-80 mt-1">${esc(profile.tagline)}</p>` : ''}
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 shrink-0">
+              <a href="${buildDeepLink('friend', profile.siteUrl, profile.displayName, profile.avatarUrl)}" class="accent-solid px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm shadow">
+                + Add to Friend Ring
+              </a>
+              <a href="./api/manifest.json" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-xl card-surface text-xs font-mono hover:opacity-80">
+                JSON API
+              </a>
+            </div>
+          </div>
+          ${stackHasBody ? `<div class="px-5 sm:px-8 pb-6">
+            ${profile.bio ? `<p class="text-base leading-relaxed max-w-3xl mb-4 whitespace-pre-line">${esc(profile.bio)}</p>` : ''}
+            ${profile.now && profile.now.text ? `<p class="text-sm rounded-lg px-3 py-1.5 mb-4 inline-block bg-indigo-500/10 border border-indigo-500/30"><strong>Now:</strong> ${esc(profile.now.text)}</p>` : ''}
+            ${(profile.interests || []).length ? `<div class="flex flex-wrap gap-2 mb-4">${(profile.interests || []).map(tag => `<span class="text-xs px-3 py-1 rounded-full bg-white/10 font-medium">#${esc(tag)}</span>`).join('')}</div>` : ''}
+            ${stackHasMeta ? `<div class="flex flex-wrap gap-4 text-xs opacity-80 pt-3 border-t border-white/10">
+              ${profile.location ? `<span>📍 ${esc(profile.location)}</span>` : ''}
+              ${profile.atprotoHandle ? `<span>🦋 ATProto: @${esc(profile.atprotoHandle)}</span>` : ''}
+              ${(profile.customLinks || []).map(l => `<a href="${safeUrl(l.url)}" target="_blank" rel="noopener noreferrer" class="underline hover:opacity-100">🔗 ${esc(l.label)}</a>`).join('')}
+            </div>` : ''}
+          </div>` : ''}
+        </div>
+
+        ${headerAdHtml}
+
+        ${blocksHtml}
+        ${olderPostsHtml}
+
+        ${footerAdHtml}
+        ${footerHtml}
+      `;
+      }
+
+      // Interactive extras: lightbox, post view, sortable tables (pageEnhancements.ts)
+      const installPageEnhancements = function installPageEnhancements(ctx) {
+    const doc = document;
+    const root = ctx.root;
+    const esc = ctx.esc;
+    const safeUrl = ctx.safeUrl;
+    const link = ctx.buildDeepLink;
+    // Sortable tables: header buttons sort the rows, numbers in number order
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
+    root.querySelectorAll('.prose-block table').forEach((table) => {
+        const head = table.tHead;
+        const body = table.tBodies && table.tBodies[0];
+        if (!head || !body || !head.rows[0] || body.rows.length < 2)
+            return;
+        const headers = Array.prototype.slice.call(head.rows[0].cells);
+        headers.forEach((th, col) => {
+            const button = doc.createElement('button');
+            button.type = 'button';
+            button.className = 'wr-sort';
+            while (th.firstChild)
+                button.appendChild(th.firstChild);
+            const icon = doc.createElement('span');
+            icon.className = 'wr-sort-icon';
+            icon.setAttribute('aria-hidden', 'true');
+            button.appendChild(icon);
+            th.appendChild(button);
+            button.addEventListener('click', () => {
+                const ascending = th.getAttribute('aria-sort') !== 'ascending';
+                headers.forEach((h) => h.removeAttribute('aria-sort'));
+                th.setAttribute('aria-sort', ascending ? 'ascending' : 'descending');
+                const cellText = (row) => (row.cells[col] ? row.cells[col].textContent || '' : '').trim();
+                Array.prototype.slice
+                    .call(body.rows)
+                    .sort((a, b) => (ascending ? 1 : -1) * collator.compare(cellText(a), cellText(b)))
+                    .forEach((row) => body.appendChild(row));
+            });
+        });
+    });
+    if (typeof HTMLDialogElement === 'undefined')
+        return null;
+    const photoIndex = {};
+    (ctx.albums || []).forEach((album) => {
+        (album.photos || []).forEach((photo, index) => {
+            photoIndex[photo.id] = { album: album, index: index };
+        });
+    });
+    const itemIndex = {};
+    (ctx.items || []).forEach((item) => {
+        itemIndex[item.id] = item;
+    });
+    const dialog = doc.createElement('dialog');
+    dialog.className = 'wr-dialog';
+    doc.body.appendChild(dialog);
+    let current = null;
+    let opener = null;
+    let touchX = null;
+    const setHash = (hash) => {
+        try {
+            history.replaceState(null, '', location.pathname + location.search + (hash ? '#' + hash : ''));
+        }
+        catch (e) {
+            // sandboxed previews may refuse; the dialog still works
+        }
+    };
+    const show = () => {
+        if (!dialog.open)
+            dialog.showModal();
+        const close = dialog.querySelector('[data-wr="close"]');
+        if (close)
+            close.focus();
+    };
+    const bar = (label, extra) => '<div class="wr-bar"><span>' + label + '</span><div class="wr-bar-buttons">' + (extra || '') +
+        '<button type="button" class="wr-close" data-wr="close" aria-label="Close">✕</button></div></div>';
+    // Full screen shows the photo as large as the screen allows. A <dialog> can't go full screen
+    // itself, so the lightbox inside it does; browsers without element full screen (iPhone) get no button.
+    const canFullscreen = !!doc.fullscreenEnabled;
+    const fullscreenLightbox = () => {
+        const el = doc.fullscreenElement;
+        return el && dialog.contains(el) ? el : null;
+    };
+    const fullscreenIcon = (on) => '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' +
+        (on ? 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5' : 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5') + '"/></svg>';
+    const fullscreenButton = (on) => {
+        const label = on ? 'Exit full screen' : 'Full screen';
+        return '<button type="button" class="wr-close" data-wr="fullscreen" aria-label="' + label + '" title="' + label + '">' + fullscreenIcon(on) + '</button>';
+    };
+    const toggleFullscreen = () => {
+        if (fullscreenLightbox()) {
+            doc.exitFullscreen().catch(() => undefined);
+            return;
+        }
+        const lightbox = dialog.querySelector('.wr-lightbox');
+        if (canFullscreen && lightbox && lightbox.requestFullscreen)
+            lightbox.requestFullscreen().catch(() => undefined);
+    };
+    const showPhoto = (photoId) => {
+        const entry = photoIndex[photoId];
+        if (!entry)
+            return false;
+        current = entry;
+        const album = entry.album;
+        const photos = album.photos;
+        const photo = photos[entry.index];
+        const many = photos.length > 1;
+        const title = photo.caption || album.title;
+        dialog.setAttribute('aria-label', 'Photo: ' + title);
+        const full = fullscreenLightbox();
+        const content = bar(esc(album.title) + (many ? ' · ' + (entry.index + 1) + ' / ' + photos.length : ''), canFullscreen ? fullscreenButton(!!full) : '') +
+            '<div class="wr-stage">' +
+            (many ? '<button type="button" class="wr-nav wr-prev" data-wr="prev" aria-label="Previous photo">‹</button>' : '') +
+            '<img src="' + safeUrl(photo.url) + '" alt="' + esc(photo.altText || photo.caption) + '"' + (canFullscreen ? ' title="Double-click for full screen"' : '') + ' />' +
+            (many ? '<button type="button" class="wr-nav wr-next" data-wr="next" aria-label="Next photo">›</button>' : '') +
+            '</div><div class="wr-caption">' +
+            (photo.caption ? '<p class="wr-title">' + esc(photo.caption) + '</p>' : '') +
+            (photo.altText && photo.altText !== photo.caption ? '<p class="wr-muted">' + esc(photo.altText) + '</p>' : '') +
+            ((photo.tags || []).length ? '<p class="wr-muted">' + photo.tags.map((t) => '#' + esc(t)).join(' ') + '</p>' : '') +
+            '<div class="wr-actions">' +
+            '<a href="' + link('like', photo.canonicalUrl, title, photo.url, 'photo') + '">♥ Like</a>' +
+            '<a href="' + link('share', photo.canonicalUrl, title, photo.url, 'photo') + '">↻ Share</a>' +
+            '<a href="' + safeUrl(photo.url) + '" target="_blank" rel="noopener noreferrer" data-wr-full-size>Open full size</a>' +
+            '</div></div>';
+        // Browsing in full screen swaps the photo inside the full-screen lightbox, so it stays full screen
+        if (full)
+            full.innerHTML = content;
+        else
+            dialog.innerHTML = '<div class="wr-lightbox">' + content + '</div>';
+        setHash('photo-' + encodeURIComponent(photo.id));
+        show();
+        return true;
+    };
+    const showPost = (itemId) => {
+        const item = itemIndex[itemId];
+        if (!item)
+            return false;
+        current = null;
+        dialog.setAttribute('aria-label', 'Post: ' + (item.title || ''));
+        dialog.innerHTML = '<div class="wr-post">' + bar(esc(ctx.profile.displayName)) + ctx.renderItem(item) + '</div>';
+        setHash('post-' + encodeURIComponent(item.id));
+        show();
+        return true;
+    };
+    // Hand-off to Webring Studio: explain the step and offer web fallbacks before the browser's own
+    // "open this application?" prompt, which pages can't change. "Don't ask again" skips this sheet.
+    const HANDOFF_KEY = 'webring-studio-handoff';
+    const askFirst = () => {
+        try {
+            return localStorage.getItem(HANDOFF_KEY) !== 'direct';
+        }
+        catch (e) {
+            return true;
+        }
+    };
+    let handoffUrl = '';
+    const showHandoff = (href) => {
+        let params;
+        try {
+            params = new URL(href).searchParams;
+        }
+        catch (e) {
+            return false;
+        }
+        const action = params.get('action') || '';
+        const title = params.get('title') || '';
+        const target = params.get('targetUrl') || '';
+        const quoted = title ? ' “' + esc(title) + '”' : '';
+        const heading = action === 'like' ? 'Like' + quoted
+            : action === 'share' ? 'Share' + quoted
+                : action === 'comment' ? 'Comment on' + quoted
+                    : action === 'friend' ? 'Add ' + esc(title || 'this site') + ' as a friend'
+                        : action === 'join-ring' ? 'Join the' + quoted + ' webring'
+                            : 'Open in Webring Studio';
+        const isWeb = /^https?:\/\//i.test(target);
+        // A post or photo on this page: copy its page link (#post-…, #photo-…), not the JSON address
+        const pageBase = /^https?:$/.test(location.protocol)
+            ? location.href.split('#')[0]
+            : String(ctx.profile.siteUrl || '').replace(/\/?$/, '/');
+        let webLink = target;
+        const item = (ctx.items || []).find((i) => i.canonicalUrl === target);
+        const photoId = Object.keys(photoIndex).find((id) => {
+            const entry = photoIndex[id];
+            return entry.album.photos[entry.index].canonicalUrl === target;
+        });
+        if (item)
+            webLink = pageBase + '#post-' + encodeURIComponent(item.id);
+        else if (photoId)
+            webLink = pageBase + '#photo-' + encodeURIComponent(photoId);
+        handoffUrl = isWeb ? webLink : '';
+        current = null;
+        dialog.setAttribute('aria-label', heading.replace(/&[^;]+;/g, ''));
+        dialog.innerHTML =
+            '<div class="wr-sheet card-surface"><div class="wr-sheet-head"><h2>' + heading + '</h2>' +
+                '<button type="button" class="wr-close" data-wr="close" aria-label="Close">✕</button></div>' +
+                '<p class="wr-sheet-note">This happens in <strong>Webring Studio</strong>, the free desktop app behind this site. Your browser will ask before opening it; choose <em>Always allow</em>, where offered, to skip that next time.</p>' +
+                '<a class="wr-go" data-wr-go href="' + esc(href) + '">Open in Webring Studio</a>' +
+                '<label class="wr-sheet-check"><input type="checkbox" data-wr-remember /> Don’t ask again on this site</label>' +
+                (isWeb
+                    ? '<div class="wr-sheet-alt"><p>No app? ' + (action === 'join-ring' ? 'Copy the ring’s address:' : action === 'friend' ? 'Copy the site’s address:' : 'Copy the link:') + '</p>' +
+                        '<div class="wr-sheet-copy"><input type="text" readonly value="' + esc(handoffUrl) + '" aria-label="Link" />' +
+                        '<button type="button" data-wr="copy">Copy</button>' +
+                        (typeof navigator.share === 'function' && action !== 'join-ring' ? '<button type="button" data-wr="share">Share…</button>' : '') +
+                        '</div></div>'
+                    : '') +
+                '<a class="wr-sheet-about" href="' + safeUrl(ctx.projectUrl) + '" target="_blank" rel="noopener noreferrer">What’s Webring Studio?</a></div>';
+        show();
+        return true;
+    };
+    const isHandoffLink = (el) => el && /^webring:/i.test(el.getAttribute('href') || '') && !el.hasAttribute('data-wr-go');
+    const maybeHandoff = (ev) => {
+        if (ev.defaultPrevented || ev.button > 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey)
+            return false;
+        const anchor = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+        if (!isHandoffLink(anchor) || !askFirst())
+            return false;
+        if (!showHandoff(anchor.getAttribute('href')))
+            return false;
+        ev.preventDefault();
+        if (!opener)
+            opener = anchor;
+        return true;
+    };
+    root.addEventListener('click', maybeHandoff);
+    const step = (delta) => {
+        if (!current)
+            return;
+        const photos = current.album.photos;
+        showPhoto(photos[(current.index + delta + photos.length) % photos.length].id);
+    };
+    root.addEventListener('click', (ev) => {
+        if (ev.defaultPrevented || ev.button > 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey)
+            return;
+        const target = ev.target && ev.target.closest ? ev.target.closest('[data-lightbox], [data-open-post]') : null;
+        if (!target)
+            return;
+        const opened = target.hasAttribute('data-open-post')
+            ? showPost(target.getAttribute('data-open-post'))
+            : showPhoto(target.getAttribute('data-photo-id'));
+        if (opened) {
+            ev.preventDefault();
+            opener = target;
+        }
+    });
+    dialog.addEventListener('click', (ev) => {
+        if (ev.target === dialog)
+            return dialog.close(); // backdrop
+        if (maybeHandoff(ev))
+            return; // Like / Share in the lightbox or post view
+        const go = ev.target && ev.target.closest ? ev.target.closest('[data-wr-go]') : null;
+        if (go) {
+            const remember = dialog.querySelector('[data-wr-remember]');
+            if (remember && remember.checked) {
+                try {
+                    localStorage.setItem(HANDOFF_KEY, 'direct');
+                }
+                catch (e) {
+                    // private mode: the sheet will simply show again
+                }
+            }
+            setTimeout(() => dialog.close(), 300); // let the browser start the hand-off first
+            return;
+        }
+        const button = ev.target && ev.target.closest ? ev.target.closest('[data-wr]') : null;
+        if (!button)
+            return;
+        const action = button.getAttribute('data-wr');
+        if (action === 'close')
+            dialog.close();
+        else if (action === 'fullscreen')
+            toggleFullscreen();
+        else if (action === 'copy') {
+            const field = dialog.querySelector('.wr-sheet-copy input');
+            const done = () => {
+                button.textContent = 'Copied ✓';
+            };
+            const fallback = () => {
+                if (!field)
+                    return;
+                field.select();
+                let copied = false;
+                try {
+                    copied = doc.execCommand('copy');
+                }
+                catch (e) {
+                    copied = false;
+                }
+                if (copied)
+                    done();
+                else
+                    button.textContent = 'Press Ctrl/⌘+C';
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText)
+                navigator.clipboard.writeText(handoffUrl).then(done, fallback);
+            else
+                fallback();
+        }
+        else if (action === 'share') {
+            navigator.share({ url: handoffUrl }).catch(() => undefined);
+        }
+        else
+            step(action === 'prev' ? -1 : 1);
+    });
+    dialog.addEventListener('keydown', (ev) => {
+        if (!current)
+            return;
+        if (ev.key === 'ArrowLeft')
+            step(-1);
+        else if (ev.key === 'ArrowRight')
+            step(1);
+        else if (ev.key === 'f' && canFullscreen && !ev.metaKey && !ev.ctrlKey && !ev.altKey)
+            toggleFullscreen();
+    });
+    dialog.addEventListener('dblclick', (ev) => {
+        if (current && ev.target && ev.target.closest && ev.target.closest('.wr-stage img'))
+            toggleFullscreen();
+    });
+    doc.addEventListener('fullscreenchange', () => {
+        const button = dialog.querySelector('[data-wr="fullscreen"]');
+        if (button)
+            button.outerHTML = fullscreenButton(!!fullscreenLightbox());
+    });
+    dialog.addEventListener('touchstart', (ev) => {
+        touchX = ev.touches && ev.touches[0] ? ev.touches[0].clientX : null;
+    }, { passive: true });
+    dialog.addEventListener('touchend', (ev) => {
+        const endX = ev.changedTouches && ev.changedTouches[0] ? ev.changedTouches[0].clientX : null;
+        if (current && touchX !== null && endX !== null && Math.abs(endX - touchX) > 50)
+            step(endX < touchX ? 1 : -1);
+        touchX = null;
+    });
+    dialog.addEventListener('close', () => {
+        if (fullscreenLightbox())
+            doc.exitFullscreen().catch(() => undefined);
+        current = null;
+        dialog.innerHTML = '';
+        setHash('');
+        if (opener && opener.focus)
+            opener.focus();
+        opener = null;
+    });
+    // #post-<id> and #photo-<id> open on load and when the address changes
+    const openFromHash = () => {
+        const match = /^#(post|photo)-(.+)$/.exec(location.hash || '');
+        if (!match)
+            return;
+        let id = match[2];
+        try {
+            id = decodeURIComponent(id);
+        }
+        catch (e) {
+            return;
+        }
+        if (match[1] === 'post')
+            showPost(id);
+        else
+            showPhoto(id);
+    };
+    window.addEventListener('hashchange', openFromHash);
+    openFromHash();
+    // Older posts loaded later (archives) can be opened in the post view too
+    return {
+        addItems: (items) => {
+            (items || []).forEach((item) => {
+                itemIndex[item.id] = item;
+            });
+        },
+    };
+};
+      let enhancements = null;
+      if (installPageEnhancements && !(profile.appearance && profile.appearance.interactions === 'off')) {
+        try {
+          enhancements = installPageEnhancements({ root, profile, albums: allAlbums, items: allItems, esc, safeUrl, buildDeepLink, renderItem, projectUrl: "https://github.com/lnsCorey/webring-studio" });
+        } catch (err) {
+          console.warn('Interactive extras unavailable:', err);
+        }
+      }
+
+      // Loading an archive month appends its posts in the page's layout
+      async function loadArchiveItems(url) {
+        const embedded = window.__WEBRING_ARCHIVES__;
+        let doc = embedded && Object.prototype.hasOwnProperty.call(embedded, url) ? embedded[url] : null;
+        if (!doc && window.location.protocol.startsWith('http')) {
+          const res = await fetch('./' + String(url).replace(/^\/+/, ''), { credentials: 'omit', cache: 'no-cache' });
+          if (res.ok) doc = await res.json();
+        }
+        if (!doc || !Array.isArray(doc.items)) throw new Error('Archive unavailable');
+        return doc.items.filter(i => i && typeof i.id === 'string' && typeof i.canonicalUrl === 'string');
+      }
+      root.addEventListener('click', async function(ev) {
+        const button = ev.target && ev.target.closest ? ev.target.closest('[data-archive-url]') : null;
+        if (!button || button.disabled) return;
+        const list = root.querySelector('[data-archive-list]');
+        if (!list) return;
+        button.disabled = true;
+        try {
+          const loaded = await loadArchiveItems(button.getAttribute('data-archive-url'));
+          loaded.forEach(i => allItems.push(i));
+          if (enhancements && enhancements.addItems) enhancements.addItems(loaded);
+          const group = document.createElement('div');
+          group.className = 'older-month-items mb-8';
+          group.innerHTML = '<h3 class="text-lg font-bold mb-3">' + esc(button.getAttribute('data-archive-label')) + '</h3>' +
+            '<div class="' + archiveView.wrapClass + '">' + loaded.map(archiveView.renderItem).join('') + '</div>';
+          list.appendChild(group);
+          button.classList.add('opacity-50');
+        } catch (err) {
+          button.disabled = false;
+          button.setAttribute('title', 'Couldn\'t load this month. Try again.');
+        }
+      });
+
+      // Initialize any rendered AdSense slots
+      if (profile.adsAddon && profile.adsAddon.enabled && typeof window !== 'undefined') {
+        const adNodes = root.querySelectorAll('ins.adsbygoogle');
+        adNodes.forEach(() => {
+          try {
+            (window.adsbygoogle = window.adsbygoogle || []).push({});
+          } catch (e) {}
+        });
+      }
+
+      // Optional GA4 Webring interaction click tracking
+      if (profile.analyticsAddon && profile.analyticsAddon.enabled && profile.analyticsAddon.trackRingInteractions !== false && typeof window.gtag === 'function') {
+        root.addEventListener('click', function(ev) {
+          const anchor = ev.target && ev.target.closest ? ev.target.closest('a[href^="webring://"]') : null;
+          if (anchor) {
+            window.gtag('event', 'webring_interact', {
+              href: anchor.getAttribute('href') || ''
+            });
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
