@@ -2,8 +2,20 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-ux",
   "did": "did:web:lnscorey.github.io:webring-ux",
-  "updatedAt": "2026-12-07T14:48:59.847Z",
+  "updatedAt": "2026-12-07T15:15:49.469Z",
   "friends": [
+    {
+      "id": "friend-c0cfbe24",
+      "siteUrl": "https://lnscorey.github.io/codemancer",
+      "did": "did:web:lnscorey.github.io:codemancer",
+      "displayName": "Codemancer",
+      "handle": "lnscorey.github.io",
+      "avatarUrl": "",
+      "bio": "",
+      "relationship": [],
+      "visibility": "public",
+      "addedAt": "2026-12-07T15:14:15.854Z"
+    },
     {
       "id": "friend-12dcab30",
       "siteUrl": "https://lines2code.com/social",
@@ -57,8 +69,8 @@
   "endorsements": [],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T14:48:59.847Z",
+    "created": "2026-12-07T15:15:49.469Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-ux#key-1",
-    "signatureValue": "nv3lfkkxEvpo_1finrIX6lxeDKwojBUlxILl37EWmBAgj8nOUmp3hq3w7urUfY1BfMERq8Hz0DAaOjzBH-enAg"
+    "signatureValue": "3GL45fzoIN73z1NZ-hR-IsgXwJDoxqJ4A8up1IESa9X_i0Wcf4_9vTQzCC8TJnB5aLb4iEOcFCCDxR5kzlkqDw"
   }
 }

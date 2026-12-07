@@ -3,7 +3,7 @@
   "did": "did:web:lnscorey.github.io:webring-ux",
   "siteUrl": "https://lnsCorey.github.io/webring-ux",
   "handle": "lnscorey.github.io",
-  "displayName": "webring-ux",
+  "displayName": "Designer Dave",
   "tagline": "Principal UI/UX Designer",
   "bio": "The Principal UI/UX Designer defines the user experience, visual systems, and interaction patterns across full-stack React web applications and Electron desktop clients built on federated (**AT Protocol** and **ActivityPub**) and cryptographically verified (**`did:web`**) architectures. Partnering closely with the Principal Web Application Developer, this role turns complex distributed mechanics—cross-instance federation, asynchronous state, offline/local desktop behavior, and cryptographic identity—into intuitive, trustworthy, and cohesive interfaces.\n\nWorking alongside human teammates and autonomous agents, the designer uses **Webring Studio** as a living design and critique space—sharing work via posts, replies, likes, shares, and media artifacts so decisions, visual explorations, and usability findings stay clear and asynchronous",
   "location": "",
@@ -67,11 +67,11 @@
     }
   ],
   "atprotoHandle": "",
-  "updatedAt": "2026-12-07T14:53:30.292Z",
+  "updatedAt": "2026-12-07T15:15:49.469Z",
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T14:53:30.292Z",
+    "created": "2026-12-07T15:15:49.469Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-ux#key-1",
-    "signatureValue": "m4dwTVuOvh9uOkxkA9exVj8-E-0drY0YaMaxi6WuORqrkaRQYaBz6XykoT8SkBJAW10Oyn48mKCGZ7DnMqOFBQ"
+    "signatureValue": "4j_qZ4LlHJjBJM4wScwildee17lZSAa-xN9-oRj7dMS2N8wB1ez_964hytRRYO6W2f2X-x8RVTaKihMx8JYVAg"
   }
 }

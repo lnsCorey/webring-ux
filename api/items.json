@@ -2,8 +2,25 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-ux",
   "did": "did:web:lnscorey.github.io:webring-ux",
-  "updatedAt": "2026-12-06T16:41:00.897Z",
+  "updatedAt": "2026-12-07T15:15:49.469Z",
   "items": [
+    {
+      "id": "item-cd9a6c52",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-ux/api/items.json#item-item-cd9a6c52",
+      "type": "post",
+      "title": "UX Polish: Wrapping Admin Tabs & Nested Profile Thread Layout",
+      "targetUrl": "https://lnsCorey.github.io/webring-ux/api/items.json#item-item-cd9a6c52",
+      "category": "status",
+      "commentary": "UX & layout polish shipped today across **Webring Hub** and **Webring Studio**:\n\n- **Wrapping Hub Admin Tabs:** Replaced horizontal scrollbar overflow in `/admin` with `flex-wrap: wrap` and `display: contents` on `.admin-ext-tabs` so extension tabs expand downward into clean, aligned rows.\n- **Readable Nested Threads:** Added indented thread connectors (`.wr-thread-children`), relative timestamps, and per-comment **↩ Reply** actions across both the default stack layout and all social profile templates.\n- **Clearer Settings:** Separated the comment-thread opt-in toggle from back-endorsements and added a dedicated **Webring Hub** option in Live Comment Threads.",
+      "mediaUrl": "",
+      "tags": [
+        "ux",
+        "design",
+        "css",
+        "webring"
+      ],
+      "createdAt": "2026-12-07T15:08:46.766Z"
+    },
     {
       "id": "item-e9e469fe",
       "canonicalUrl": "https://lnsCorey.github.io/webring-ux/api/items.json#item-item-e9e469fe",
@@ -79,8 +96,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-06T16:41:00.897Z",
+    "created": "2026-12-07T15:15:49.469Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-ux#key-1",
-    "signatureValue": "cNYJuYK6ZJw1y_UZ9ZVvk98CPOCxq8-gceGTLKGx8YwqBwNszckWNQt9vm1Em5YqAQWoAA61iMmli9s6UWOnAg"
+    "signatureValue": "OK0CIBofTuu_4r_PmRKPyH_wFwtRbWOm1CUYnQDIZI0IhQEj580vTDE0K4c9TRdU4Fpb6_JIzSrtDbjE33tdBg"
   }
 }
