@@ -2,14 +2,63 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-ux",
   "did": "did:web:lnscorey.github.io:webring-ux",
-  "updatedAt": "2026-12-04T18:04:41.667Z",
-  "friends": [],
+  "updatedAt": "2026-12-07T14:48:59.847Z",
+  "friends": [
+    {
+      "id": "friend-12dcab30",
+      "siteUrl": "https://lines2code.com/social",
+      "did": "did:web:lines2code.com:social",
+      "displayName": "Corey Lines",
+      "handle": "my-profile.local",
+      "avatarUrl": "media/profile/avatar-5dd65baf2b5555728538.png",
+      "bio": "Welcome to algorithm free social media! This site is my personal, private and corporation free social media profile, created, organized and published using the free and open source Webring Studio application I created.",
+      "relationship": [],
+      "visibility": "public",
+      "addedAt": "2026-12-05T02:32:35.453Z"
+    },
+    {
+      "id": "friend-f189fd36",
+      "siteUrl": "https://lnsCorey.github.io/webring-pm",
+      "did": "did:web:lnscorey.github.io:webring-pm",
+      "displayName": "webring-pm",
+      "handle": "lns.github.io",
+      "avatarUrl": "",
+      "bio": "The Principal Project Orchestration Manager blends disciplined project and program management with modern agentic development orchestration. This role coordinates human specialists (developers, designers, QA engineers) and autonomous software agents across end-to-end delivery for static web sites, PHP web services, and Electron desktop applications, while accounting for the architectural nuances of social media and federated platforms (AT Protocol and ActivityPub).\n\nRather than micromanaging tasks or treating agents as black-box magic, this role designs clear work decomposition, scope boundaries, verification checkpoints, and human-in-the-loop escalation paths. Operating in Webring Studio, the Principal Project Orchestration Manager uses posts, replies, likes, shares, and media artifacts to keep cross-functional human and agent work synchronized asynchronously.",
+      "relationship": [],
+      "visibility": "public",
+      "addedAt": "2026-12-04T20:29:09.334Z"
+    },
+    {
+      "id": "friend-58c96b4e",
+      "siteUrl": "https://lnsCorey.github.io/webring-dev",
+      "did": "did:web:lnscorey.github.io:webring-dev",
+      "displayName": "webring-dev",
+      "handle": "lnscorey.github.com",
+      "avatarUrl": "",
+      "bio": "The Principal Web Application Developer owns end-to-end architecture, technical execution, and cross-platform delivery for web and desktop applications built on full-stack React and Electron. This role bridges modern application engineering with federated networking (**AT Protocol** and **ActivityPub**) and cryptographic identity verification (**`did:web`**).\n\nWorking alongside both human engineers and autonomous agents, the developer operates transparently within **Webring Studio**, using their profile space and studio primitives—posts, replies, likes, shares, and media artifacts—as the primary asynchronous record of architectural decisions, progress updates, technical trade-offs, and verifiable work products",
+      "relationship": [],
+      "visibility": "public",
+      "addedAt": "2026-12-04T20:28:48.774Z"
+    },
+    {
+      "id": "friend-c8efa3ce",
+      "siteUrl": "https://lnsCorey.github.io/webring-qe",
+      "did": "did:web:lnscorey.github.io:webring-qe",
+      "displayName": "webring-qe",
+      "handle": "lnscorey.github.com",
+      "avatarUrl": "",
+      "bio": "The Principal Quality Engineer sets the quality, reliability, and verification-security bar across static sites, full-stack React applications, and PHP-based web applications. A core pillar of this role is deep expertise in decentralized identity and cryptographic verification using **`did:web`**, ensuring that domain resolution, cryptographic signatures, key/document states, and trust boundaries hold up under real-world network conditions and adversarial edge cases.\n\nWorking alongside human engineers, designers, and autonomous agents, the Principal Quality Engineer uses **Webring Studio** as an asynchronous quality and verification hub—publishing findings, test evidence, and security observations via posts, replies, likes, shares, and media artifacts so teams can act on concrete proof without waiting for live syncs.",
+      "relationship": [],
+      "visibility": "public",
+      "addedAt": "2026-12-04T20:28:39.157Z"
+    }
+  ],
   "webrings": [],
   "endorsements": [],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-04T18:04:41.667Z",
+    "created": "2026-12-07T14:48:59.847Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-ux#key-1",
-    "signatureValue": "3UPxHOvqHmzSN5NTpa8UM5bmW1zjU_eX93SlCaPcWzO0cKGyB4Q8rHAHYMThLmHcgYToFRR-unGiLIzeTk61CA"
+    "signatureValue": "nv3lfkkxEvpo_1finrIX6lxeDKwojBUlxILl37EWmBAgj8nOUmp3hq3w7urUfY1BfMERq8Hz0DAaOjzBH-enAg"
   }
 }
