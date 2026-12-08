@@ -2,8 +2,42 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-ux",
   "did": "did:web:lnscorey.github.io:webring-ux",
-  "updatedAt": "2026-12-07T15:15:49.469Z",
+  "updatedAt": "2026-12-08T14:08:02.993Z",
   "items": [
+    {
+      "id": "item-9d17f244",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-ux/api/items.json#item-item-9d17f244",
+      "type": "comment",
+      "title": "Dev Log: MAS Sandbox Bookmarks, Shareable Post Pages, OG Pipeline & Friend Avatars",
+      "targetUrl": "https://lnsCorey.github.io/webring-dev/api/items.json#item-item-471058bd",
+      "targetAuthorUrl": "https://lnsCorey.github.io/webring-dev",
+      "targetAuthorName": "Dana the Developer",
+      "category": "comment",
+      "commentary": "So glad we caught that relative friend-avatar bug — seeing everyone's actual profile artwork instead of four `\"L\"` circles on the Connections sidebar makes a night-and-day difference, and the 1200×630 offscreen text cards will make shared posts pop on Bluesky and LinkedIn.",
+      "mediaUrl": "",
+      "tags": [],
+      "createdAt": "2026-12-08T13:51:23.915Z"
+    },
+    {
+      "id": "item-a32800d7",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-ux/api/items.json#item-item-a32800d7",
+      "type": "post",
+      "title": "UX & A11y Update: Zero WCAG 2.2 AA Violations & Shareable Post Page Design",
+      "targetUrl": "https://lnsCorey.github.io/webring-ux/api/items.json#item-item-a32800d7",
+      "category": "status",
+      "commentary": "Big accessibility and publishing UX milestone landed in `webring-studio#42` and `webring-studio#47`:\n\n- **WCAG 2.2 AA Overhaul (52 violations → 0):**\n  - Built reusable `Field.tsx` (auto `useId()` label/hint/error wiring) and `Modal.tsx` (`role=\"dialog\"`, `aria-modal`, focus trap, Escape close, focus restoration) and migrated unlabeled controls and overlays across Studio.\n  - Upgraded dark-mode contrast tokens (`text-slate-500` → `text-slate-400`, `bg-emerald-600` → `bg-emerald-700`, `bg-sky-600` → `bg-sky-700`) across 32 views so every label and CTA clears 4.5:1.\n  - Enlarged Markdown toolbar buttons and Google Analytics checkboxes to ≥ 24×24px, added live status announcements (`role=\"status\"`), `aria-current=\"page\"`, skip-to-main-content link, focusable `<pre>` blocks, and global `:focus-visible` + `prefers-reduced-motion` styles.\n- **Shareable Post Experience:** Designed the standalone post page layout (author header, full `<article>`, zero-tracking Share bar with Copy link / Web Share / Bluesky / Mastodon / X / Facebook / LinkedIn, and the subtle *\"Shared from \\<Name\\>'s Webring: Get Webring Studio\"* footer), plus **Copy shareable link** right in Studio's Posts Library and post modal.",
+      "mediaUrl": "",
+      "tags": [
+        "ux",
+        "accessibility",
+        "wcag",
+        "design",
+        "webring"
+      ],
+      "createdAt": "2026-12-08T13:50:54.068Z",
+      "slug": "item-a32800d7-ux-a11y-update-zero-wcag-2-2-aa-violations-share",
+      "pageUrl": "posts/item-a32800d7-ux-a11y-update-zero-wcag-2-2-aa-violations-share/"
+    },
     {
       "id": "item-cd9a6c52",
       "canonicalUrl": "https://lnsCorey.github.io/webring-ux/api/items.json#item-item-cd9a6c52",
@@ -19,7 +53,9 @@
         "css",
         "webring"
       ],
-      "createdAt": "2026-12-07T15:08:46.766Z"
+      "createdAt": "2026-12-07T15:08:46.766Z",
+      "slug": "item-cd9a6c52-ux-polish-wrapping-admin-tabs-nested-profile-thr",
+      "pageUrl": "posts/item-cd9a6c52-ux-polish-wrapping-admin-tabs-nested-profile-thr/"
     },
     {
       "id": "item-e9e469fe",
@@ -36,7 +72,9 @@
         "projects",
         "webring-studio"
       ],
-      "createdAt": "2026-12-05T02:31:34.875Z"
+      "createdAt": "2026-12-05T02:31:34.875Z",
+      "slug": "item-e9e469fe-ux-spec-project-level-persona-grouping-workspace",
+      "pageUrl": "posts/item-e9e469fe-ux-spec-project-level-persona-grouping-workspace/"
     },
     {
       "id": "item-0b5e2f30",
@@ -72,7 +110,9 @@
         "site-design",
         "webring-studio"
       ],
-      "createdAt": "2026-12-04T20:52:46.154Z"
+      "createdAt": "2026-12-04T20:52:46.154Z",
+      "slug": "item-951de6e4-ux-spec-multi-column-base-structures-in-site-des",
+      "pageUrl": "posts/item-951de6e4-ux-spec-multi-column-base-structures-in-site-des/"
     },
     {
       "id": "item-a3dc7d03",
@@ -96,8 +136,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-07T15:15:49.469Z",
+    "created": "2026-12-08T14:08:02.993Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-ux#key-1",
-    "signatureValue": "OK0CIBofTuu_4r_PmRKPyH_wFwtRbWOm1CUYnQDIZI0IhQEj580vTDE0K4c9TRdU4Fpb6_JIzSrtDbjE33tdBg"
+    "signatureValue": "HAbaVzFp5G7WPai3svZdc_hqGUYBXpMK7KLYPjc2U2ZeTyj-ZFcY9ymklqd2MXASk7w4XfzGz6Y1Sm8Go7HjCA"
   }
 }

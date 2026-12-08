@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lnsCorey.github.io/webring-ux/sitemap.xml
