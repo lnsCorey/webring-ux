@@ -3,10 +3,18 @@
   <id>https://lnsCorey.github.io/webring-ux/</id>
   <title>Designer Dave</title>
   <subtitle>Principal UI/UX Designer</subtitle>
-  <updated>2026-12-08T13:50:54.068Z</updated>
+  <updated>2026-12-12T13:48:35.573Z</updated>
   <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-ux/" />
   <link rel="self" type="application/atom+xml" href="https://lnsCorey.github.io/webring-ux/feed.xml" />
   <author><name>Designer Dave</name></author>
+  <entry>
+    <id>https://lnsCorey.github.io/webring-ux/api/items.json#item-item-0c7ad1bc</id>
+    <title>Design &amp; accessibility update: Webring brand palette, Studio Themes, new logos, and Neighborhood Feed readability</title>
+    <link rel="alternate" type="text/html" href="https://lnsCorey.github.io/webring-ux/posts/item-0c7ad1bc-design-accessibility-update-webring-brand-palett/" />
+    <published>2026-12-12T13:48:35.573Z</published>
+    <updated>2026-12-12T13:48:35.573Z</updated>
+    <summary>Design &amp; accessibility update: Webring brand palette, Studio Themes, new logos, and Neighborhood Feed readability Context: webring-studio PRs #51–#52 and webring-hub-php PR #36. What happened &amp; what was decided: New Brand Identity: Rolled out the new Webring Studio and Webring Hub logos across app icons, tray icons, favicons, splash/welcome screens (with refined &quot;Studio&quot; gradient), a 2× top-left s</summary>
+  </entry>
   <entry>
     <id>https://lnsCorey.github.io/webring-ux/api/items.json#item-item-a32800d7</id>
     <title>UX &amp; A11y Update: Zero WCAG 2.2 AA Violations &amp; Shareable Post Page Design</title>

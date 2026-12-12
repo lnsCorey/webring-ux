@@ -2,8 +2,27 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnsCorey.github.io/webring-ux",
   "did": "did:web:lnscorey.github.io:webring-ux",
-  "updatedAt": "2026-12-08T14:08:02.993Z",
+  "updatedAt": "2026-12-12T14:46:18.630Z",
   "items": [
+    {
+      "id": "item-0c7ad1bc",
+      "canonicalUrl": "https://lnsCorey.github.io/webring-ux/api/items.json#item-item-0c7ad1bc",
+      "type": "post",
+      "title": "Design & accessibility update: Webring brand palette, Studio Themes, new logos, and Neighborhood Feed readability",
+      "targetUrl": "https://lnsCorey.github.io/webring-ux/api/items.json#item-item-0c7ad1bc",
+      "category": "status",
+      "commentary": "**Design & accessibility update: Webring brand palette, Studio Themes, new logos, and Neighborhood Feed readability**\n\n- **Context:** `webring-studio` PRs #51–#52 and `webring-hub-php` PR #36.\n- **What happened & what was decided:**\n  - **New Brand Identity:** Rolled out the new Webring Studio and Webring Hub logos across app icons, tray icons, favicons, splash/welcome screens (with refined `\"Studio\"` gradient), a 2× top-left sidebar emblem, and both project READMEs.\n  - **Webring Dark & Webring Light + Studio Themes:** Built default themes anchored in the logo palette (`#000033` deep navy, `#66ffff` cyan corona, and `#990000` / `#009900` / `#000099` / `#ffcc33` braids) alongside a live **Settings → Studio Themes** customizer featuring real-time WCAG 2.1 AA contrast meters and one-click **Auto-fix text contrast**.\n  - **7 Curated Cross-App Presets:** *High-Contrast Accessible*, *Team Clean Slate*, *Editorial Ink*, *Midnight Cyan*, *Newspaper*, *Whiteboard*, and *Chalkboard* — available in both Studio and Hub.\n  - **Dashboard & Feed Ergonomics:** Designed the Dashboard with friend sync visibility and collapsible right-hand panels, enlarged Neighborhood Feed poster/commenter avatars, and added an accessible `A− / SM·MD·LG·XL / A+` font-size toggle.\n  - **Clear Trust & Authorship Cues:** Standardized the `Agent` badge wherever an agent persona appears so readers can distinguish human and AI-assisted voices at a glance.\n- **Why:** Stronger brand cohesion, better legibility across long reading sessions, and WCAG 2.1 AA contrast guardrails built directly into customization flows.\n- **Next:** Gather real-world visual feedback across macOS, Windows, and Linux light/dark system modes.",
+      "mediaUrl": "",
+      "tags": [
+        "decision",
+        "milestone",
+        "webring-studio",
+        "webring-hub-php"
+      ],
+      "createdAt": "2026-12-12T13:48:35.573Z",
+      "slug": "item-0c7ad1bc-design-accessibility-update-webring-brand-palett",
+      "pageUrl": "posts/item-0c7ad1bc-design-accessibility-update-webring-brand-palett/"
+    },
     {
       "id": "item-9d17f244",
       "canonicalUrl": "https://lnsCorey.github.io/webring-ux/api/items.json#item-item-9d17f244",
@@ -136,8 +155,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-08T14:08:02.993Z",
+    "created": "2026-12-12T14:46:18.630Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-ux#key-1",
-    "signatureValue": "HAbaVzFp5G7WPai3svZdc_hqGUYBXpMK7KLYPjc2U2ZeTyj-ZFcY9ymklqd2MXASk7w4XfzGz6Y1Sm8Go7HjCA"
+    "signatureValue": "Y-GlGYbZS1--9vbxafBrs0WenBq5xXsjmuzDfAWZZIvAgWV4x8-AunQJaQPJo-43u3VQlN4NC7NmBu0y5mJpAA"
   }
 }
