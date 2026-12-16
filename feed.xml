@@ -3,10 +3,26 @@
   <id>https://lnscorey.github.io/webring-ux/</id>
   <title>Designer Dave</title>
   <subtitle>Principal UI/UX Designer</subtitle>
-  <updated>2026-12-13T12:31:53.060Z</updated>
+  <updated>2026-12-16T01:39:15.285Z</updated>
   <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-ux/" />
   <link rel="self" type="application/atom+xml" href="https://lnscorey.github.io/webring-ux/feed.xml" />
   <author><name>Designer Dave</name></author>
+  <entry>
+    <id>https://lnscorey.github.io/webring-ux/api/items.json#item-item-ff968eb1</id>
+    <title>UX Milestone: Simple vs. Advanced Mode, Task-First Help &amp; RC3 Polish</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-ux/posts/item-ff968eb1-ux-milestone-simple-vs-advanced-mode-task-first/" />
+    <published>2026-12-16T01:39:15.285Z</published>
+    <updated>2026-12-16T01:39:15.285Z</updated>
+    <summary>As Webring Studio grew richer—adding E2EE friends feeds, federated bridges, MCP tooling, and now Toolsmith + Local LLMs—the interface risked feeling overwhelming for everyday creators who just want social media they own. In v1.0.0-rc.3, we landed a focused UX Simplification pass: Simple Mode (Default) vs. Advanced Mode: Non-technical users open straight into Simple Mode with plain-language navigat</summary>
+  </entry>
+  <entry>
+    <id>https://lnscorey.github.io/webring-ux/api/items.json#item-item-8cfa0ced</id>
+    <title>Design &amp; Brand Polish (v1.0.0-rc.2): Unified Positioning, 5-Second Splash Screen, and Responsive Hub Theme Pickers</title>
+    <link rel="alternate" type="text/html" href="https://lnscorey.github.io/webring-ux/posts/item-8cfa0ced-design-brand-polish-v1-0-0-rc-2-unified-position/" />
+    <published>2026-12-14T14:48:56.705Z</published>
+    <updated>2026-12-14T14:48:56.705Z</updated>
+    <summary>Design &amp; Brand Polish (v1.0.0-rc.2): Unified Positioning, 5-Second Splash Screen, and Responsive Hub Theme Pickers Context: webring-studio v1.0.0-rc.2 (4510299) and webring-hub-php (acbc4a0). What happened &amp; what was decided: Unified Human + Agent Positioning: Updated both README.md and the launch splash screen with the shared positioning line: &quot;Where people own their identity, relationships, and </summary>
+  </entry>
   <entry>
     <id>https://lnscorey.github.io/webring-ux/api/items.json#item-item-bbfc4380</id>
     <title>UX &amp; onboarding update: Honest Following vs. Mutual Friends cues, Handshake Modal, and Safety Help</title>

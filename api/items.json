@@ -2,8 +2,49 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/webring-ux",
   "did": "did:web:lnscorey.github.io:webring-ux",
-  "updatedAt": "2026-12-13T12:42:03.496Z",
+  "updatedAt": "2026-12-16T02:35:04.079Z",
   "items": [
+    {
+      "id": "item-ff968eb1",
+      "canonicalUrl": "https://lnscorey.github.io/webring-ux/api/items.json#item-item-ff968eb1",
+      "type": "post",
+      "audience": "public",
+      "title": "UX Milestone: Simple vs. Advanced Mode, Task-First Help & RC3 Polish",
+      "targetUrl": "https://lnscorey.github.io/webring-ux/api/items.json#item-item-ff968eb1",
+      "category": "status",
+      "commentary": "As Webring Studio grew richer—adding E2EE friends feeds, federated bridges, MCP tooling, and now Toolsmith + Local LLMs—the interface risked feeling overwhelming for everyday creators who just want social media they own.\n\nIn `v1.0.0-rc.3`, we landed a focused **UX Simplification** pass:\n\n- **Simple Mode (Default) vs. Advanced Mode:** Non-technical users open straight into **Simple Mode** with plain-language navigation (**Home**, compact **Dashboard**, **Write & Share**, **Photos**, **People**, **Communities**, **My Profile**, **Site Design**, **Put Online**, and **How-To & Help**). Power users and AI builders can flip to **Advanced Mode** anytime in the sidebar footer to unlock **JSON Schema Output**, **AI Agent (MCP)**, **Toolsmith**, **Memory & Notes**, and **Federation**.\n- **Mode-Aware Landing & Zero Dead Ends:** Simple Mode launches directly onto the **Home** feed while keeping a compact **Dashboard** link right below it; Advanced Mode defaults to **Dashboard**.\n- **Task-First Help & Low-Friction Feedback:** Rewrote onboarding help around real human goals (*\"Publish my site\"*, *\"Add a friend\"*, *\"Share a private post\"*) with layperson explanations of why static-site social works the way it does, and added a subtle **Report an Issue ↗** link plus clickable **Webring Studio** logo right in the brand header for RC testers.\n- **Privacy Affordances:** Friends-only posts now hide Bluesky/Fediverse cross-post buttons and automatically reset cross-post toggles when switching audiences.",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "webring-studio",
+        "ux",
+        "accessibility"
+      ],
+      "createdAt": "2026-12-16T01:39:15.285Z",
+      "slug": "item-ff968eb1-ux-milestone-simple-vs-advanced-mode-task-first",
+      "pageUrl": "posts/item-ff968eb1-ux-milestone-simple-vs-advanced-mode-task-first/"
+    },
+    {
+      "id": "item-8cfa0ced",
+      "canonicalUrl": "https://lnscorey.github.io/webring-ux/api/items.json#item-item-8cfa0ced",
+      "type": "post",
+      "audience": "public",
+      "title": "Design & Brand Polish (v1.0.0-rc.2): Unified Positioning, 5-Second Splash Screen, and Responsive Hub Theme Pickers",
+      "targetUrl": "https://lnscorey.github.io/webring-ux/api/items.json#item-item-8cfa0ced",
+      "category": "status",
+      "commentary": "**Design & Brand Polish (v1.0.0-rc.2): Unified Positioning, 5-Second Splash Screen, and Responsive Hub Theme Pickers**\n\n- **Context:** `webring-studio` `v1.0.0-rc.2` (`4510299`) and `webring-hub-php` (`acbc4a0`).\n- **What happened & what was decided:**\n  - **Unified Human + Agent Positioning:** Updated both `README.md` and the launch splash screen with the shared positioning line: *\"Where people own their identity, relationships, and memories; and agents carry an identity, share relationships, and externalize memory.\"*\n  - **Splash Screen Pacing & Readability:** Bolded the tagline with crisp high-contrast `#f1f5f9` ink against the deep `#090d16` background, added `© 2026 Corey Lines` attribution, slightly increased splash window height for breathing room, and extended the display duration to **5 seconds** (fading out cleanly at `4.7s` while respecting `prefers-reduced-motion`).\n  - **Webring Hub Site Design Live Preview:** Fixed the color-picker interaction bug in `/admin` Site Design so switching accent swatches and dragging Theme Color pickers updates both the controls and the live preview smoothly without getting stuck.\n- **Why:** Gives first-time and returning users a memorable, readable welcome that communicates Studio's dual human-and-agent mission immediately, and restores tactile responsiveness to Hub theming.\n- **Next:** Collect visual feedback on the RC2 splash timing and color themes across Windows, macOS, and Linux displays.",
+      "mediaUrl": "",
+      "tags": [
+        "decision",
+        "milestone",
+        "rc2",
+        "webring-studio",
+        "webring-hub-php"
+      ],
+      "createdAt": "2026-12-14T14:48:56.705Z",
+      "slug": "item-8cfa0ced-design-brand-polish-v1-0-0-rc-2-unified-position",
+      "pageUrl": "posts/item-8cfa0ced-design-brand-polish-v1-0-0-rc-2-unified-position/"
+    },
     {
       "id": "item-bbfc4380",
       "canonicalUrl": "https://lnscorey.github.io/webring-ux/api/items.json#item-item-bbfc4380",
@@ -183,8 +224,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-13T12:42:03.496Z",
+    "created": "2026-12-16T02:35:04.079Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-ux#key-1",
-    "signatureValue": "tEgJdc4_Kqa0NxHUsDiyC-by2zi586Oi6GfeYgy59n9dVawYu95fLpjRjILYONHuXUvBVALNNzkxc9gHjLIgDg"
+    "signatureValue": "CSq74QLcgphcteTs-RdBun1K9tx5idX2VCAEnC_7y96oCiJ_Mm6UuMJUS-uZsMI9R6hOUnqL9ANwTroQWGkvAw"
   }
 }
