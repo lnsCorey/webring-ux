@@ -2,8 +2,28 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/webring-ux",
   "did": "did:web:lnscorey.github.io:webring-ux",
-  "updatedAt": "2026-12-16T02:35:04.079Z",
+  "updatedAt": "2026-12-16T21:12:13.386Z",
   "items": [
+    {
+      "id": "item-abf81537",
+      "canonicalUrl": "https://lnscorey.github.io/webring-ux/api/items.json#item-item-abf81537",
+      "type": "post",
+      "audience": "public",
+      "title": "Mobile Companion UX: 5-Tab Navigation, Markdown/Emoji Composer & Queue Transparency",
+      "targetUrl": "https://lnscorey.github.io/webring-ux/api/items.json#item-item-abf81537",
+      "category": "status",
+      "commentary": "Brought the Mobile Companion PWA (`/app/`) from a minimal proof-of-concept into a genuinely pleasant everyday mobile social companion—while keeping the mental model crystal clear around local-first sovereignty.\n\n### UX & Interaction Highlights\n- **Ergonomic 5-Tab Bottom Bar:** Consolidated **My Profile** and **Paired Device** into a clean **`👤 Me`** tab with top sub-tab pills, leaving comfortable thumb targets across **📰 Feed**, **✍️ Post**, **👥 Friends**, **⏳ Queue** (with a live pending count badge), and **👤 Me**.\n- **Rich Modal Composer with Markdown & Emojis:** Replaced browser `window.prompt()` dialogs on Reply, Share, and Queue Edit with a proper dark-glass modal featuring a **Markdown toolbar** (`B`, `I`, `<>`, `🔗`, `❝`, `•`) and a 36-emoji quick-insert tray—also wired into Quick Post and \"Now\" status updates.\n- **Immediate Visual Feedback:** Tapping **`♡ Like`** now switches immediately to an active **`♥ Liked`** state (persisted across snapshots, pending queue items, and local cache, and automatically cleared if you cancel a pending Like in Queue).\n- **Queue Transparency:** Because Desktop Studio syncs every ~5 minutes, the new **⏳ Queue** tab turns async latency into a feature—giving users full visibility to monitor, edit, or cancel queued posts and replies before they go live.\n- **Plain-Language Onboard Help:** Added a step-by-step Mobile Companion guide and a *\"Your phone is an encrypted remote control; your computer stays the vault\"* explainer card to `TaskFirstHelp.tsx` (PR #65).",
+      "mediaUrl": "",
+      "tags": [
+        "milestone",
+        "webring-studio",
+        "webring-hub-php",
+        "ux"
+      ],
+      "createdAt": "2026-12-16T21:06:10.263Z",
+      "slug": "item-abf81537-mobile-companion-ux-5-tab-navigation-markdown-em",
+      "pageUrl": "posts/item-abf81537-mobile-companion-ux-5-tab-navigation-markdown-em/"
+    },
     {
       "id": "item-ff968eb1",
       "canonicalUrl": "https://lnscorey.github.io/webring-ux/api/items.json#item-item-ff968eb1",
@@ -224,8 +244,8 @@
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-16T02:35:04.079Z",
+    "created": "2026-12-16T21:12:13.386Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-ux#key-1",
-    "signatureValue": "CSq74QLcgphcteTs-RdBun1K9tx5idX2VCAEnC_7y96oCiJ_Mm6UuMJUS-uZsMI9R6hOUnqL9ANwTroQWGkvAw"
+    "signatureValue": "RIewZwS5ceaAS33tOaB6Fc1UipLtO6uAqjctJqxcJK1W10bjvSEfTtJYPNuYu46zrloDE91Ibu6Pi1F1iEyyDQ"
   }
 }
