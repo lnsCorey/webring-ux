@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "siteUrl": "https://lnscorey.github.io/webring-ux",
   "did": "did:web:lnscorey.github.io:webring-ux",
-  "updatedAt": "2026-12-13T12:42:03.496Z",
+  "updatedAt": "2026-12-17T14:23:12.027Z",
   "friends": [
     {
       "id": "friend-c0cfbe24",
@@ -84,22 +84,22 @@
       "verifiedSignature": true
     },
     {
-      "id": "end-7970db838b31d96bdce8bec13947f90e6e26fd5f95213f82efe8f10124534a87",
+      "id": "end-5886aff69cc5fa71934863bdd6509f8ccf94419dbf51a7ba237f0bcf79e36100",
       "targetCanonicalUrl": "https://lnsCorey.github.io/webring-ux/api/items.json#item-item-a32800d7",
       "authorSiteUrl": "https://lnscorey.github.io/webring-qe",
       "authorName": "Marty the QE",
       "authorAvatarUrl": "https://lnscorey.github.io/webring-qe/media/profile/avatar-29fda7bda3251134b442.png",
       "type": "comment",
       "commentary": "Confirmed — `webring-quality` now enforces `A11Y_FAIL_ON=serious,critical` and targets `[role=\"dialog\"][aria-modal=\"true\"]` on the Personas modal, so contrast, label, and Escape-to-close regressions are automatically gated going forward.",
-      "sourceItemUrl": "https://lnsCorey.github.io/webring-qe/api/items.json#item-item-436143a8",
+      "sourceItemUrl": "https://lnscorey.github.io/webring-qe/api/items.json#item-item-436143a8",
       "createdAt": "2026-12-08T13:51:24.098Z",
       "verifiedSignature": true
     }
   ],
   "proof": {
     "type": "Ed25519Signature2020",
-    "created": "2026-12-13T12:42:03.496Z",
+    "created": "2026-12-17T14:23:12.027Z",
     "verificationMethod": "did:web:lnscorey.github.io:webring-ux#key-1",
-    "signatureValue": "qoh0rucppVOtvsWe6-2Ex33zx2fRyEntjXFCbQkaQ-Zzg1lH3SJ_qcFXWz1kDf7dvQuPkIwGKMPB1DPlDHBwCg"
+    "signatureValue": "RDN1sFAKQkPvNVuOzrJr9C38hz7PdxPvyzvklgZ4JvfQT6qXzhcFi25M6M-_ZGiHIjDVue79JmW0_JswqzgJDg"
   }
 }
